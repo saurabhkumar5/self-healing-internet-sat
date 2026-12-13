@@ -2,7 +2,7 @@
 
 **A low-cost 3U CubeSat that gives internet to people without a network, predicts its own failures onboard, and hands over its users and stored messages to another satellite *before* it fails.**
 
-![Phase](https://img.shields.io/badge/current%20phase-B%20Preliminary%20definition-1F3A5F)
+![Phase](https://img.shields.io/badge/current%20phase-B%20complete%20(PDR%20passed)-1F3A5F)
 ![Process](https://img.shields.io/badge/process-ECSS%20phases%200%E2%80%93F-2E7D32)
 ![Model](https://img.shields.io/badge/build-engineering%20model-D35400)
 ![License](https://img.shields.io/badge/license-MIT-555555)
@@ -17,7 +17,7 @@
 - **Why:** small satellites often fail without warning. When a store-and-forward satellite dies, the messages on board are lost and its users lose service until the network reacts.
 - **New idea:** the satellite watches its own boards with a **visible camera + thermal camera + telemetry**, predicts onboard **which part will fail**, and **moves its users and data to another satellite before the failure**.
 - **How it is built:** step by step, like a real ESA/DLR mission: ECSS phases 0 to F, with a review at the end of each phase. Software and simulation come first; hardware comes after the design reviews.
-- **Status:** Phase 0 passed its review (MDR). Phase A passed its review (PRR). Phase B is complete: architecture, SysML v2 model, knowledge graph (SRR passed), interfaces, software architecture, FDIR, verification plan and bill of materials. The Preliminary Design Review (PDR) is in review.
+- **Status:** Phase 0 passed its review (MDR). Phase A passed its review (PRR). Phase B is complete: architecture, SysML v2 model, knowledge graph (SRR passed), interfaces, software architecture, FDIR, verification plan and bill of materials. The Preliminary Design Review (PDR) has passed. Phase C is next.
 
 ## The three core modules
 
@@ -55,7 +55,7 @@ Details: [prior art and novelty summary](docs/phase0/prior_art.md).
 |---|---|---|---|
 | 0 | Mission analysis and needs identification | MDR | ✅ Complete, MDR passed with open items |
 | A | Feasibility: requirements, budgets, FMEA | PRR | ✅ Complete, PRR passed with open items |
-| B | Preliminary definition: SysML model, knowledge graph, interfaces, verification plan | SRR, PDR | ✅ Complete, SRR passed, PDR in review |
+| B | Preliminary definition: SysML model, knowledge graph, interfaces, verification plan | SRR, PDR | ✅ Complete, SRR and PDR passed with open items |
 | C | Detailed definition: flight software in the loop, all simulations | CDR | ⏳ Next |
 | D | Qualification and production: FlatSat, HIL, 3U engineering model | QR, AR, ORR | Not started |
 | E | Operations: ground demonstration of the full mission | FRR, LRR, CRR, ELR | Not started |

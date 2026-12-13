@@ -1,6 +1,6 @@
 # PDR - Preliminary Design Review
 
-**Phase:** End of Phase B · **Date prepared:** 14 December 2026 · **Status:** Ready for review, decision pending
+**Phase:** End of Phase B · **Date prepared:** 14 December 2026 · **Status:** Passed with open items (14 December 2026)
 
 ## 1. Documents under review
 
@@ -59,6 +59,8 @@
 | Decision | Pass / Pass with open items / Rework |
 |---|---|
 | Reviewer | Saurabh Kumar |
-| Date | *(to be filled)* |
-| Result | *(to be filled)* |
-| Baseline tag | v3-PDR *(after decision)* |
+| Date | 14 December 2026 |
+| Result | **Pass with open items** |
+| Reason | The design meets every system requirement (Q1), every interface is defined, every requirement has a verification activity (Q6), all budgets including cost close, and the SysML v2 model passes the official check. The open items need Phase C work and do not block it. |
+| Conditions | OI-05 is still open; OI-A5, DP-1 and DP-2 are done in Phase C and checked at the CDR. |
+| Baseline tag | v3-PDR |
