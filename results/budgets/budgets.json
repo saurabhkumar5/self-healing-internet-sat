@@ -1,0 +1,303 @@
+{
+  "link": {
+    "Uplink, user node 14 dBm ERP (868.0-868.6 MHz, 1 % duty)": {
+      "10deg": {
+        "range_km": 1695.0,
+        "fspl_db": 155.8,
+        "prx_dbm": -144.1,
+        "margin_db": {
+          "7": -20.1,
+          "9": -14.1,
+          "10": -11.1,
+          "12": -7.1
+        }
+      },
+      "20deg": {
+        "range_km": 1193.0,
+        "fspl_db": 152.7,
+        "prx_dbm": -141.1,
+        "margin_db": {
+          "7": -17.1,
+          "9": -11.1,
+          "10": -8.1,
+          "12": -4.1
+        }
+      },
+      "30deg": {
+        "range_km": 910.0,
+        "fspl_db": 150.4,
+        "prx_dbm": -138.7,
+        "margin_db": {
+          "7": -14.7,
+          "9": -8.7,
+          "10": -5.7,
+          "12": -1.7
+        }
+      },
+      "45deg": {
+        "range_km": 683.0,
+        "fspl_db": 147.9,
+        "prx_dbm": -136.2,
+        "margin_db": {
+          "7": -12.2,
+          "9": -6.2,
+          "10": -3.2,
+          "12": 0.8
+        }
+      },
+      "60deg": {
+        "range_km": 571.0,
+        "fspl_db": 146.3,
+        "prx_dbm": -134.7,
+        "margin_db": {
+          "7": -10.7,
+          "9": -4.7,
+          "10": -1.7,
+          "12": 2.3
+        }
+      },
+      "90deg": {
+        "range_km": 500.0,
+        "fspl_db": 145.2,
+        "prx_dbm": -133.5,
+        "margin_db": {
+          "7": -9.5,
+          "9": -3.5,
+          "10": -0.5,
+          "12": 3.5
+        }
+      }
+    },
+    "Uplink, user node 22 dBm (869.4-869.65 MHz sub-band, 10 % duty)": {
+      "10deg": {
+        "range_km": 1695.0,
+        "fspl_db": 155.8,
+        "prx_dbm": -136.6,
+        "margin_db": {
+          "7": -12.6,
+          "9": -6.6,
+          "10": -3.6,
+          "12": 0.4
+        }
+      },
+      "20deg": {
+        "range_km": 1193.0,
+        "fspl_db": 152.7,
+        "prx_dbm": -133.6,
+        "margin_db": {
+          "7": -9.6,
+          "9": -3.6,
+          "10": -0.6,
+          "12": 3.4
+        }
+      },
+      "30deg": {
+        "range_km": 910.0,
+        "fspl_db": 150.4,
+        "prx_dbm": -131.2,
+        "margin_db": {
+          "7": -7.2,
+          "9": -1.2,
+          "10": 1.8,
+          "12": 5.8
+        }
+      },
+      "45deg": {
+        "range_km": 683.0,
+        "fspl_db": 147.9,
+        "prx_dbm": -128.7,
+        "margin_db": {
+          "7": -4.7,
+          "9": 1.3,
+          "10": 4.3,
+          "12": 8.3
+        }
+      },
+      "60deg": {
+        "range_km": 571.0,
+        "fspl_db": 146.3,
+        "prx_dbm": -127.2,
+        "margin_db": {
+          "7": -3.2,
+          "9": 2.8,
+          "10": 5.8,
+          "12": 9.8
+        }
+      },
+      "90deg": {
+        "range_km": 500.0,
+        "fspl_db": 145.2,
+        "prx_dbm": -126.0,
+        "margin_db": {
+          "7": -2.0,
+          "9": 4.0,
+          "10": 7.0,
+          "12": 11.0
+        }
+      }
+    },
+    "Downlink, satellite 22 dBm to ground station (3 dBi antenna)": {
+      "10deg": {
+        "range_km": 1695.0,
+        "fspl_db": 155.8,
+        "prx_dbm": -136.3,
+        "margin_db": {
+          "7": -12.3,
+          "9": -6.3,
+          "10": -3.3,
+          "12": 0.7
+        }
+      },
+      "20deg": {
+        "range_km": 1193.0,
+        "fspl_db": 152.7,
+        "prx_dbm": -133.2,
+        "margin_db": {
+          "7": -9.2,
+          "9": -3.2,
+          "10": -0.2,
+          "12": 3.8
+        }
+      },
+      "30deg": {
+        "range_km": 910.0,
+        "fspl_db": 150.4,
+        "prx_dbm": -130.9,
+        "margin_db": {
+          "7": -6.9,
+          "9": -0.9,
+          "10": 2.1,
+          "12": 6.1
+        }
+      },
+      "45deg": {
+        "range_km": 683.0,
+        "fspl_db": 147.9,
+        "prx_dbm": -128.4,
+        "margin_db": {
+          "7": -4.4,
+          "9": 1.6,
+          "10": 4.6,
+          "12": 8.6
+        }
+      },
+      "60deg": {
+        "range_km": 571.0,
+        "fspl_db": 146.3,
+        "prx_dbm": -126.8,
+        "margin_db": {
+          "7": -2.8,
+          "9": 3.2,
+          "10": 6.2,
+          "12": 10.2
+        }
+      },
+      "90deg": {
+        "range_km": 500.0,
+        "fspl_db": 145.2,
+        "prx_dbm": -125.7,
+        "margin_db": {
+          "7": -1.7,
+          "9": 4.3,
+          "10": 7.3,
+          "12": 11.3
+        }
+      }
+    },
+    "Downlink, satellite 22 dBm to ground station with 12 dBi tracking Yagi": {
+      "10deg": {
+        "range_km": 1695.0,
+        "fspl_db": 155.8,
+        "prx_dbm": -127.3,
+        "margin_db": {
+          "7": -3.3,
+          "9": 2.7,
+          "10": 5.7,
+          "12": 9.7
+        }
+      },
+      "20deg": {
+        "range_km": 1193.0,
+        "fspl_db": 152.7,
+        "prx_dbm": -124.2,
+        "margin_db": {
+          "7": -0.2,
+          "9": 5.8,
+          "10": 8.8,
+          "12": 12.8
+        }
+      },
+      "30deg": {
+        "range_km": 910.0,
+        "fspl_db": 150.4,
+        "prx_dbm": -121.9,
+        "margin_db": {
+          "7": 2.1,
+          "9": 8.1,
+          "10": 11.1,
+          "12": 15.1
+        }
+      },
+      "45deg": {
+        "range_km": 683.0,
+        "fspl_db": 147.9,
+        "prx_dbm": -119.4,
+        "margin_db": {
+          "7": 4.6,
+          "9": 10.6,
+          "10": 13.6,
+          "12": 17.6
+        }
+      },
+      "60deg": {
+        "range_km": 571.0,
+        "fspl_db": 146.3,
+        "prx_dbm": -117.8,
+        "margin_db": {
+          "7": 6.2,
+          "9": 12.2,
+          "10": 15.2,
+          "12": 19.2
+        }
+      },
+      "90deg": {
+        "range_km": 500.0,
+        "fspl_db": 145.2,
+        "prx_dbm": -116.7,
+        "margin_db": {
+          "7": 7.3,
+          "9": 13.3,
+          "10": 16.3,
+          "12": 20.3
+        }
+      }
+    }
+  },
+  "doppler_khz": 20.4,
+  "power": {
+    "load_avg_w": 0.462,
+    "load_bus_w": 0.544,
+    "load_with_margin_w": 0.653,
+    "peak_w": 2.44,
+    "gen_sun_w": 7.59,
+    "gen_avg_w": 4.08,
+    "eclipse_energy_wh": 0.38,
+    "battery_wh": 7.77,
+    "dod": 0.049
+  },
+  "mass": {
+    "cbe_g": 825,
+    "mev_g": 949,
+    "with_margin_g": 1139,
+    "limit_g": 6000
+  },
+  "data": {
+    "demand_bytes_per_day": 37376,
+    "capacity_bytes_per_day": {
+      "Uplink, user node 14 dBm ERP (868.0-868.6 MHz, 1 % duty)": 0,
+      "Uplink, user node 22 dBm (869.4-869.65 MHz sub-band, 10 % duty)": 18102,
+      "Downlink, satellite 22 dBm to ground station (3 dBi antenna)": 19772,
+      "Downlink, satellite 22 dBm to ground station with 12 dBi tracking Yagi": 155896
+    }
+  }
+}

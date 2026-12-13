@@ -2,7 +2,7 @@
 
 **A low-cost 3U CubeSat that gives internet to people without a network, predicts its own failures onboard, and hands over its users and stored messages to another satellite *before* it fails.**
 
-![Phase](https://img.shields.io/badge/current%20phase-0%20Mission%20analysis-1F3A5F)
+![Phase](https://img.shields.io/badge/current%20phase-A%20Feasibility-1F3A5F)
 ![Process](https://img.shields.io/badge/process-ECSS%20phases%200%E2%80%93F-2E7D32)
 ![Model](https://img.shields.io/badge/build-engineering%20model-D35400)
 ![License](https://img.shields.io/badge/license-MIT-555555)
@@ -17,15 +17,15 @@
 - **Why:** small satellites often fail without warning. When a store-and-forward satellite dies, the messages on board are lost and its users lose service until the network reacts.
 - **New idea:** the satellite watches its own boards with a **visible camera + thermal camera + telemetry**, predicts onboard **which part will fail**, and **moves its users and data to another satellite before the failure**.
 - **How it is built:** step by step, like a real ESA/DLR mission: ECSS phases 0 to F, with a review at the end of each phase. Software and simulation come first; hardware comes after the design reviews.
-- **Status:** Phase 0 (mission analysis) is complete and its review (MDR) has passed. Phase A (feasibility) is next.
+- **Status:** Phase 0 passed its review (MDR). Phase A (feasibility: requirements, orbit, budgets, FMEA) is complete and in review (PRR).
 
 ## The three core modules
 
 | | Module | What it does | Novel? |
 |---|---|---|---|
 | **M1** | Internet provision | Store-and-forward messaging over LoRa 868 MHz on hardware. 5G/6G NTN (Non-Terrestrial Network) constellation, beams and handover in simulation. | No, this already exists. It is the service that M2 and M3 protect. |
-| **M2** | Satellite doctor | Fuses a visible image, a thermal image and current/voltage/temperature telemetry to predict onboard which part will fail. Only small health reports are downlinked, never video. | **Yes.** No implemented image + thermal + telemetry fusion for satellite self-diagnosis was found in the literature. |
-| **M3** | Handover before death | When the doctor predicts a failure, stored messages and served users move to another satellite before the failure. Compared with the normal reactive method. | **Yes.** Closest prior art moves data because of an external radiation threat, not a predicted internal failure, and does not move users. |
+| **M2** | Satellite doctor | Fuses a visible image, a thermal image and current/voltage/temperature telemetry to predict onboard which part will fail. Only small health reports are downlinked, never video. | **Yes.** Onboard prediction from telemetry alone already exists. Fusing images and thermal images of the satellite's own boards with telemetry was not found. |
+| **M3** | Handover before death | When the doctor predicts a failure, stored messages and served users move to another satellite before the failure. Compared with the normal reactive method. | **Yes.** Closest prior art moves stored data when a link is lost, or moves tasks after a failure. None is triggered by a predicted internal failure, and none moves users. |
 
 Details: [prior art and novelty summary](docs/phase0/prior_art.md).
 
@@ -54,8 +54,8 @@ Details: [prior art and novelty summary](docs/phase0/prior_art.md).
 | Phase | Name | Review | Status |
 |---|---|---|---|
 | 0 | Mission analysis and needs identification | MDR | ✅ Complete, MDR passed with open items |
-| A | Feasibility: requirements, budgets, FMEA | PRR | ⏳ Next |
-| B | Preliminary definition: SysML model, interfaces, verification plan | SRR, PDR | Not started |
+| A | Feasibility: requirements, budgets, FMEA | PRR | ✅ Complete, in review |
+| B | Preliminary definition: SysML model, knowledge graph, interfaces, verification plan | SRR, PDR | ⏳ Next |
 | C | Detailed definition: flight software in the loop, all simulations | CDR | Not started |
 | D | Qualification and production: FlatSat, HIL, 3U engineering model | QR, AR, ORR | Not started |
 | E | Operations: ground demonstration of the full mission | FRR, LRR, CRR, ELR | Not started |
@@ -74,6 +74,12 @@ Each review is tagged in Git (for example `v0-MDR`) so every baseline can be che
 | What is new | [Prior art and novelty](docs/phase0/prior_art.md) |
 | What could go wrong | [Risk register](docs/risk/risk_register.md) |
 | The Phase 0 review | [MDR](docs/reviews/MDR.md) |
+| What the system must do | [Requirements](docs/phaseA/requirements.md) |
+| Whether it can be done | [Feasibility summary](docs/phaseA/feasibility_summary.md) |
+| Passes and eclipses | [Orbit analysis](docs/phaseA/orbit_analysis.md) |
+| Link, power, mass, data | [Budgets](docs/phaseA/budgets.md) |
+| How parts can fail | [FMEA](docs/fmea/fmea_v1.md) |
+| The Phase A review | [PRR](docs/reviews/PRR.md) |
 
 ## Planned hardware (low cost, off the shelf)
 
@@ -85,9 +91,29 @@ Estimated hardware cost: about €650 to €700. The final list is fixed at the 
 
 C/C++ flight software on the microcontrollers (framework chosen in Phase B) · Python simulations (orbit, network, handover) · 6G NTN simulation tools · TinyML for onboard inference (trained on Earth, uploaded over the radio link) · SysML for the system model · GitHub Actions for automated tests.
 
-## Results
+## Results so far (Phase A, orbit design case)
 
-Results (plots and numbers for M1, M2 and M3) will appear here from Phase C onwards.
+| Result | Value |
+|---|---|
+| Reference orbit | 500 km sun-synchronous, 97.4 deg, 94.6 min period |
+| Passes over Berlin above 10 deg | About 4 per day, 6 min each, 24 min per day |
+| Eclipse | About 35 min every orbit |
+| Power | 0.65 W load (with margin) versus about 4.1 W generated |
+| Mass | About 1.14 kg with margins (limit 6 kg) |
+| Downlink | Closes with a 12 dBi tracking ground antenna (4.2x daily demand) |
+| Uplink | Closes at 22 dBm with SF10 to SF12 above about 20 deg (small margin) |
+
+![Passes over Berlin](results/orbit/elevation_day1.png)
+
+Results for M1, M2 and M3 will appear here from Phase C onwards.
+
+## Run the analysis
+
+```
+pip install -r requirements.txt
+python sim/orbit/contact_windows.py
+python sim/budgets/budgets.py
+```
 
 ## The bigger vision
 

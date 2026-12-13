@@ -1,0 +1,82 @@
+{
+  "inputs": {
+    "altitude_km": 500.0,
+    "orbit": "circular sun-synchronous",
+    "ltdn_hours": 10.5,
+    "epoch_utc": "2027-03-01T00:00:00+00:00",
+    "days_simulated": 7,
+    "ground_station": "Berlin",
+    "gs_lat_deg": 52.52,
+    "gs_lon_deg": 13.405
+  },
+  "orbit": {
+    "inclination_deg": 97.4,
+    "raan_deg": 139.19,
+    "period_min": 94.62,
+    "orbits_per_day": 15.22
+  },
+  "passes": {
+    "mask_0deg": {
+      "passes_total": 49,
+      "passes_per_day": 7.0,
+      "mean_duration_min": 8.75,
+      "max_duration_min": 11.54,
+      "contact_min_per_day": 61.2,
+      "max_gap_hours": 9.69
+    },
+    "mask_5deg": {
+      "passes_total": 35,
+      "passes_per_day": 5.0,
+      "mean_duration_min": 7.44,
+      "max_duration_min": 9.2,
+      "contact_min_per_day": 37.2,
+      "max_gap_hours": 11.25
+    },
+    "mask_10deg": {
+      "passes_total": 28,
+      "passes_per_day": 4.0,
+      "mean_duration_min": 6.11,
+      "max_duration_min": 7.37,
+      "contact_min_per_day": 24.4,
+      "max_gap_hours": 12.83
+    },
+    "mask_20deg": {
+      "passes_total": 20,
+      "passes_per_day": 2.86,
+      "mean_duration_min": 3.8,
+      "max_duration_min": 4.91,
+      "contact_min_per_day": 10.8,
+      "max_gap_hours": 12.89
+    },
+    "mask_30deg": {
+      "passes_total": 12,
+      "passes_per_day": 1.71,
+      "mean_duration_min": 2.64,
+      "max_duration_min": 3.41,
+      "contact_min_per_day": 4.5,
+      "max_gap_hours": 23.64
+    }
+  },
+  "minutes_per_day_by_elevation_band_deg": {
+    "10-20": 13.76,
+    "20-30": 6.17,
+    "30-45": 3.24,
+    "45-60": 0.74,
+    "60-90": 0.57
+  },
+  "eclipse": {
+    "sunlit_fraction": 0.633,
+    "mean_eclipse_min": 34.7,
+    "max_eclipse_min": 35.0
+  },
+  "slant_range_km": {
+    "elev_0deg": 2575.0,
+    "elev_5deg": 2078.0,
+    "elev_10deg": 1695.0,
+    "elev_20deg": 1193.0,
+    "elev_30deg": 910.0,
+    "elev_45deg": 683.0,
+    "elev_60deg": 571.0,
+    "elev_90deg": 500.0
+  }
+}
