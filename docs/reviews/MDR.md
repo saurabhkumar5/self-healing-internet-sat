@@ -1,6 +1,6 @@
 # MDR - Mission Definition Review
 
-**Phase:** End of Phase 0 · **Date prepared:** 13 December 2026 · **Status:** Ready for review, decision pending
+**Phase:** End of Phase 0 · **Date prepared:** 13 December 2026 · **Status:** Passed with open items (13 December 2026)
 
 ## 1. Documents under review
 
@@ -44,5 +44,9 @@
 | Decision | Pass / Pass with open items / Rework |
 |---|---|
 | Reviewer | Saurabh Kumar |
-| Result | *(to be filled)* |
-| Baseline tag | v0-MDR *(after decision)* |
+| Date | 13 December 2026 |
+| Result | **Pass with open items** |
+| Reason | All Phase 0 documents exist and every checklist item is met. The open items OI-01 to OI-05 need Phase A work (budgets, FMEA, orbit choice) and do not block the start of Phase A. |
+| Conditions | OI-01 to OI-05 must be closed before the PRR at the end of Phase A. |
+| Note | The reviewer is also the author. An independent read by a professor or mentor is requested (OI-05, risk R-10). |
+| Baseline tag | v0-MDR |
