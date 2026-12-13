@@ -17,7 +17,7 @@
 - **Why:** small satellites often fail without warning. When a store-and-forward satellite dies, the messages on board are lost and its users lose service until the network reacts.
 - **New idea:** the satellite watches its own boards with a **visible camera + thermal camera + telemetry**, predicts onboard **which part will fail**, and **moves its users and data to another satellite before the failure**.
 - **How it is built:** step by step, like a real ESA/DLR mission: ECSS phases 0 to F, with a review at the end of each phase. Software and simulation come first; hardware comes after the design reviews.
-- **Status:** Phase 0 passed its review (MDR). Phase A (feasibility: requirements, orbit, budgets, FMEA) is complete and in review (PRR).
+- **Status:** Phase 0 passed its review (MDR). Phase A (feasibility: requirements, orbit, budgets, FMEA) passed its review (PRR). Phase B is next.
 
 ## The three core modules
 
@@ -54,7 +54,7 @@ Details: [prior art and novelty summary](docs/phase0/prior_art.md).
 | Phase | Name | Review | Status |
 |---|---|---|---|
 | 0 | Mission analysis and needs identification | MDR | ✅ Complete, MDR passed with open items |
-| A | Feasibility: requirements, budgets, FMEA | PRR | ✅ Complete, in review |
+| A | Feasibility: requirements, budgets, FMEA | PRR | ✅ Complete, PRR passed with open items |
 | B | Preliminary definition: SysML model, knowledge graph, interfaces, verification plan | SRR, PDR | ⏳ Next |
 | C | Detailed definition: flight software in the loop, all simulations | CDR | Not started |
 | D | Qualification and production: FlatSat, HIL, 3U engineering model | QR, AR, ORR | Not started |

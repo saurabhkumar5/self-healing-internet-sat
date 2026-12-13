@@ -1,6 +1,6 @@
 # PRR - Preliminary Requirements Review
 
-**Phase:** End of Phase A · **Date prepared:** 13 December 2026 · **Status:** Ready for review, decision pending
+**Phase:** End of Phase A · **Date prepared:** 13 December 2026 · **Status:** Passed with open items (13 December 2026)
 
 ## 1. Documents under review
 
@@ -57,6 +57,9 @@
 | Decision | Pass / Pass with open items / Rework |
 |---|---|
 | Reviewer | Saurabh Kumar |
-| Date | *(to be filled)* |
-| Result | *(to be filled; recommended: Pass with open items)* |
-| Baseline tag | v1-PRR *(after decision)* |
+| Date | 13 December 2026 |
+| Result | **Pass with open items** |
+| Reason | Requirements, budgets, FMEA and plans are complete; all budgets close with the design changes recorded in PA-05. The open items need Phase B work and do not block it. |
+| Conditions | OI-05 and OI-A1 to OI-A5 must be closed before the PDR at the end of Phase B. |
+| Note | The reviewer is also the author; an independent read is still requested (OI-05, risk R-10). |
+| Baseline tag | v1-PRR |
