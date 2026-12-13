@@ -1,6 +1,19 @@
 # Mission and System Requirements
 
-**Document:** PA-01 Requirements · **Phase:** A · **Version:** 0.1 · **Date:** 13 December 2026
+**Document:** PA-01 Requirements · **Phase:** A, updated in B · **Version:** 0.2 · **Date:** 13 December 2026
+
+## 0. Changes in version 0.2 (Phase B, before the SRR)
+
+| Requirement | Change | Reason |
+|---|---|---|
+| SYS-018 | Mission parent MR-04 added | Knowledge graph: no mission-requirement parent |
+| SYS-041 | Watchdog done by the independent EPS controller | Architecture: second Pico 2 is the supervisor (OI-A1) |
+| SYS-042 | CAN between main computer and EPS controller; payload over UART; parent MR-04 added | Architecture: two Pico-CAN-B modules fit the two Pico 2 boards; knowledge graph: no mission parent |
+| SYS-036 | New: handover link | Architecture |
+| SYS-037 | New: full service on Sat B after takeover | Knowledge graph: Sat B could not accept commands, adapt the data rate or keep messages across resets |
+| SYS-054 | New: switchable power lines | Architecture (load switches) |
+| SYS-063 | New: watched bay layout | Camera field of view (OI-A3) |
+| SYS-092 | New: cost tracking | Knowledge graph: MR-10 had no system requirement |
 
 ## 1. How to read this document
 
@@ -53,7 +66,7 @@
 | SYS-015 | For T1 to T4, the doctor shall reach a recall of at least 90 % with at most 5 % false alarms on the held-out test set. | MR-04 | T | SIL, EM |
 | SYS-016 | The doctor shall warn before the failure threshold is reached: at least 5 minutes ahead in accelerated bench tests and at least one orbit (95 min) ahead in simulation. | MR-04 | T | SIM, EM |
 | SYS-017 | Each health report shall be at most 64 bytes and contain: fault class, affected part, confidence and predicted time to failure. | MR-05 | T | SIL |
-| SYS-018 | The doctor model shall be updatable from the ground, with a CRC check and automatic rollback to the previous model on failure. | PTS-12 | T | FS |
+| SYS-018 | The doctor model shall be updatable from the ground, with a CRC check and automatic rollback to the previous model on failure. | MR-04, PTS-12 | T | FS |
 | SYS-019 | If a camera fails, the doctor shall continue in telemetry-only mode and report the degraded state. | MR-04 | T | FS |
 | SYS-020 | A telemetry-only baseline model shall be trained and evaluated on the same data as the fusion model. | MR-07 | A | SIM |
 
@@ -67,14 +80,16 @@
 | SYS-033 | Sat A shall enter safe mode only after Sat B confirms the complete transfer. | MR-06 | T | FS |
 | SYS-034 | An interrupted transfer shall resume without losing or duplicating messages (using message IDs). | MR-06 | T | FS |
 | SYS-035 | A reactive handover baseline shall be implemented for comparison. | MR-07 | T | SIM, EM |
+| SYS-036 | Sat A and Sat B shall exchange handover data over a direct LoRa link in the demonstration; the simulation shall compare a direct inter-satellite link with relay through the ground station. | MR-06 | T, A | FS, EM, SIM |
+| SYS-037 | After a takeover, Sat B shall provide the full store-and-forward service: receive, store persistently, deliver and acknowledge messages, accept telecommands and adapt the spreading factor. | MR-06 | T | EM |
 
 ### 3.4 Platform: data handling, modes and FDIR
 
 | ID | Requirement | Parent | Method | Where |
 |---|---|---|---|---|
 | SYS-040 | The satellite shall have the modes Safe, Nominal, Comms, Doctor and Handover, with defined transitions. | MR-04, MR-06 | R, T | SIL |
-| SYS-041 | A hardware watchdog shall reset a hung main computer within 5 s. | MR-02 | T | FS |
-| SYS-042 | The main computer and the payload computer shall communicate over CAN bus. | PTS-06 | I, T | FS |
+| SYS-041 | An independent controller (the EPS controller) shall reset a hung main computer within 5 s, using a heartbeat over CAN. | MR-02 | T | FS |
+| SYS-042 | The main computer and the EPS controller shall communicate over CAN bus; the payload computer shall connect to the main computer over UART. | MR-04, PTS-06 | I, T | FS |
 | SYS-043 | All telemetry shall carry a time stamp (GNSS time when available). | MR-04 | T | FS |
 | SYS-044 | Telecommands shall carry a sequence number and a CRC; invalid commands shall be rejected. | MR-02 | T | SIL |
 | SYS-045 | An over-current on a power line shall be detected and the line power-cycled within 100 ms. | MR-12 | T | FS |
@@ -87,6 +102,7 @@
 | SYS-051 | Battery depth of discharge per eclipse shall stay below 20 % in the orbit design case. | MR-01 | A | DOC |
 | SYS-052 | The battery shall have over-voltage, under-voltage and over-current protection. | MR-12 | I, T | FS |
 | SYS-053 | Battery voltage, current and temperature shall be measured. | MR-04 | T | FS |
+| SYS-054 | The payload, radio, GNSS and thermal camera power lines shall be switchable by the EPS controller. | MR-12 | T | FS |
 
 ### 3.6 Structure and layout
 
@@ -95,6 +111,7 @@
 | SYS-060 | The satellite shall fit the 3U envelope of 100 x 100 x 340.5 mm. | MR-08 | I | EM |
 | SYS-061 | The total mass shall stay below 6.0 kg including margins. | MR-08 | A, I | EM |
 | SYS-062 | The cameras shall have a direct view of the battery, the power board, the radio and the main connectors. | MR-04 | I | EM |
+| SYS-063 | The battery, power board, radio and main connector block shall be mounted in one watched bay of at most 90 x 55 mm, 85 to 90 mm from the cameras. | MR-04 | I | EM |
 
 ### 3.7 Ground segment
 
@@ -119,6 +136,7 @@
 |---|---|---|---|---|
 | SYS-090 | Every requirement shall be traced to at least one verification activity in the verification matrix. | MR-11 | R | DOC |
 | SYS-091 | Automated tests shall run on every push to the repository. | MR-11 | I | DOC |
+| SYS-092 | The bill of materials shall list the cost of every part, and the total shall be checked against the 750 EUR limit at every review. | MR-10 | R | DOC |
 
 ## 4. Doctor target faults (closes OI-02)
 
@@ -136,6 +154,6 @@ Chosen from the FMEA (FMEA-01) because they are among the most common CubeSat fa
 | Group | Count |
 |---|---|
 | Mission requirements | 12 |
-| System requirements | 46 |
-| System requirements verified by test (alone or with another method) | 33 |
-| System requirements verified by analysis, inspection or review only | 13 |
+| System requirements | 51 |
+| System requirements verified by test (alone or with another method) | 36 |
+| System requirements verified by analysis, inspection or review only | 15 |

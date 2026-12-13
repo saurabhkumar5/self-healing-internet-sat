@@ -2,7 +2,7 @@
 
 **A low-cost 3U CubeSat that gives internet to people without a network, predicts its own failures onboard, and hands over its users and stored messages to another satellite *before* it fails.**
 
-![Phase](https://img.shields.io/badge/current%20phase-A%20Feasibility-1F3A5F)
+![Phase](https://img.shields.io/badge/current%20phase-B%20Preliminary%20definition-1F3A5F)
 ![Process](https://img.shields.io/badge/process-ECSS%20phases%200%E2%80%93F-2E7D32)
 ![Model](https://img.shields.io/badge/build-engineering%20model-D35400)
 ![License](https://img.shields.io/badge/license-MIT-555555)
@@ -17,7 +17,7 @@
 - **Why:** small satellites often fail without warning. When a store-and-forward satellite dies, the messages on board are lost and its users lose service until the network reacts.
 - **New idea:** the satellite watches its own boards with a **visible camera + thermal camera + telemetry**, predicts onboard **which part will fail**, and **moves its users and data to another satellite before the failure**.
 - **How it is built:** step by step, like a real ESA/DLR mission: ECSS phases 0 to F, with a review at the end of each phase. Software and simulation come first; hardware comes after the design reviews.
-- **Status:** Phase 0 passed its review (MDR). Phase A (feasibility: requirements, orbit, budgets, FMEA) passed its review (PRR). Phase B is next.
+- **Status:** Phase 0 passed its review (MDR). Phase A passed its review (PRR). Phase B is under way: the architecture, the SysML v2 system model and the knowledge graph built from it are done and in review (SRR).
 
 ## The three core modules
 
@@ -55,7 +55,7 @@ Details: [prior art and novelty summary](docs/phase0/prior_art.md).
 |---|---|---|---|
 | 0 | Mission analysis and needs identification | MDR | ✅ Complete, MDR passed with open items |
 | A | Feasibility: requirements, budgets, FMEA | PRR | ✅ Complete, PRR passed with open items |
-| B | Preliminary definition: SysML model, knowledge graph, interfaces, verification plan | SRR, PDR | ⏳ Next |
+| B | Preliminary definition: SysML model, knowledge graph, interfaces, verification plan | SRR, PDR | ⏳ Part 1 done (SRR in review); part 2 next |
 | C | Detailed definition: flight software in the loop, all simulations | CDR | Not started |
 | D | Qualification and production: FlatSat, HIL, 3U engineering model | QR, AR, ORR | Not started |
 | E | Operations: ground demonstration of the full mission | FRR, LRR, CRR, ELR | Not started |
@@ -80,6 +80,11 @@ Each review is tagged in Git (for example `v0-MDR`) so every baseline can be che
 | Link, power, mass, data | [Budgets](docs/phaseA/budgets.md) |
 | How parts can fail | [FMEA](docs/fmea/fmea_v1.md) |
 | The Phase A review | [PRR](docs/reviews/PRR.md) |
+| How the system is built | [Architecture](docs/phaseB/architecture.md) |
+| Operating modes | [Modes](docs/phaseB/modes.md) |
+| The SysML v2 model | [System model](docs/phaseB/system_model.md), [model/](model/) |
+| The knowledge graph and what it found | [Knowledge graph](docs/phaseB/knowledge_graph.md) |
+| The Phase B requirements review | [SRR](docs/reviews/SRR.md) |
 
 ## Planned hardware (low cost, off the shelf)
 
@@ -105,6 +110,12 @@ C/C++ flight software on the microcontrollers (framework chosen in Phase B) · P
 
 ![Passes over Berlin](results/orbit/elevation_day1.png)
 
+### System model and knowledge graph (Phase B)
+
+The SysML v2 model (`model/`) is turned into a knowledge graph of about 300 nodes and 770 relations. Queries on the graph check traceability, fault propagation, sensor coverage, handover readiness and mode safety. On its first run it found three real gaps (two requirements without a mission parent, a mission requirement without system requirements, and missing functions on Sat B), which were fixed before the SRR.
+
+![Sat A architecture generated from the model](results/kg/architecture_satA.png)
+
 Results for M1, M2 and M3 will appear here from Phase C onwards.
 
 ## Run the analysis
@@ -113,6 +124,8 @@ Results for M1, M2 and M3 will appear here from Phase C onwards.
 pip install -r requirements.txt
 python sim/orbit/contact_windows.py
 python sim/budgets/budgets.py
+python kg/req_to_sysml.py
+python kg/sysml_to_kg.py        # needs Graphviz (dot) for the diagrams
 ```
 
 ## The bigger vision
@@ -123,7 +136,8 @@ A constellation of small satellites that gives direct-to-device connectivity, wh
 
 ```
 docs/        phase documents, reviews, requirements, verification, FMEA, risks, ICD
-model/       SysML system model
+model/       SysML v2 system model
+kg/          SysML-to-knowledge-graph mapper and queries
 sim/         orbit, digital twin, network, 6G NTN, doctor, handover simulations
 flight_sw/   flight software
 ground/      ground station and user node software

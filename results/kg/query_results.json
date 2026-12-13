@@ -1,0 +1,1056 @@
+{
+ "errors": [],
+ "Q1": {
+  "system_requirements": 51,
+  "mission_requirements": 12,
+  "sys_without_satisfying_part": [],
+  "sys_without_mission_parent": [],
+  "mission_without_system_children": [],
+  "functions_not_allocated": []
+ },
+ "Q2": [
+  {
+   "failure_mode": "FM-01",
+   "doc": "Battery capacity fade, internal resistance rise",
+   "doctor_target": "T1",
+   "criticality": 20,
+   "affected_parts": [
+    "satA.battery"
+   ],
+   "downstream_parts": [
+    "satA.canIfEps",
+    "satA.canIfObc",
+    "satA.epsCtrl",
+    "satA.gnss",
+    "satA.imu",
+    "satA.ina1",
+    "satA.ina2",
+    "satA.loadSwitches",
+    "satA.mainConnectors",
+    "satA.obc",
+    "satA.payload",
+    "satA.powerBoard",
+    "satA.radio",
+    "satA.storage",
+    "satA.thermalCam"
+   ],
+   "functions_at_risk": [
+    "F1_1",
+    "F1_2",
+    "F1_3",
+    "F1_4",
+    "F1_5",
+    "F2_1",
+    "F2_2",
+    "F2_3",
+    "F3_1",
+    "F3_3",
+    "F3_4",
+    "F3_5",
+    "F4_1",
+    "F4_2",
+    "F4_3",
+    "F4_4",
+    "F4_5",
+    "F4_6",
+    "F5_1",
+    "F5_2",
+    "F5_3",
+    "F5_5",
+    "F6_2",
+    "F6_3",
+    "F6_4",
+    "F7_1",
+    "F7_2",
+    "F7_3",
+    "F7_4",
+    "F7_5"
+   ],
+   "requirements_at_risk": [
+    "SYS-001",
+    "SYS-002",
+    "SYS-003",
+    "SYS-004",
+    "SYS-006",
+    "SYS-007",
+    "SYS-010",
+    "SYS-012",
+    "SYS-013",
+    "SYS-014",
+    "SYS-015",
+    "SYS-016",
+    "SYS-017",
+    "SYS-018",
+    "SYS-019",
+    "SYS-030",
+    "SYS-031",
+    "SYS-033",
+    "SYS-034",
+    "SYS-036",
+    "SYS-040",
+    "SYS-041",
+    "SYS-042",
+    "SYS-043",
+    "SYS-044",
+    "SYS-045",
+    "SYS-051",
+    "SYS-052",
+    "SYS-053",
+    "SYS-054"
+   ]
+  },
+  {
+   "failure_mode": "FM-02",
+   "doc": "Battery abnormal heating or swelling",
+   "doctor_target": "T1",
+   "criticality": 10,
+   "affected_parts": [
+    "satA.battery"
+   ],
+   "downstream_parts": [
+    "satA.canIfEps",
+    "satA.canIfObc",
+    "satA.epsCtrl",
+    "satA.gnss",
+    "satA.imu",
+    "satA.ina1",
+    "satA.ina2",
+    "satA.loadSwitches",
+    "satA.mainConnectors",
+    "satA.obc",
+    "satA.payload",
+    "satA.powerBoard",
+    "satA.radio",
+    "satA.storage",
+    "satA.thermalCam"
+   ],
+   "functions_at_risk": [
+    "F1_1",
+    "F1_2",
+    "F1_3",
+    "F1_4",
+    "F1_5",
+    "F2_1",
+    "F2_2",
+    "F2_3",
+    "F3_1",
+    "F3_3",
+    "F3_4",
+    "F3_5",
+    "F4_1",
+    "F4_2",
+    "F4_3",
+    "F4_4",
+    "F4_5",
+    "F4_6",
+    "F5_1",
+    "F5_2",
+    "F5_3",
+    "F5_5",
+    "F6_2",
+    "F6_3",
+    "F6_4",
+    "F7_1",
+    "F7_2",
+    "F7_3",
+    "F7_4",
+    "F7_5"
+   ],
+   "requirements_at_risk": [
+    "SYS-001",
+    "SYS-002",
+    "SYS-003",
+    "SYS-004",
+    "SYS-006",
+    "SYS-007",
+    "SYS-010",
+    "SYS-012",
+    "SYS-013",
+    "SYS-014",
+    "SYS-015",
+    "SYS-016",
+    "SYS-017",
+    "SYS-018",
+    "SYS-019",
+    "SYS-030",
+    "SYS-031",
+    "SYS-033",
+    "SYS-034",
+    "SYS-036",
+    "SYS-040",
+    "SYS-041",
+    "SYS-042",
+    "SYS-043",
+    "SYS-044",
+    "SYS-045",
+    "SYS-051",
+    "SYS-052",
+    "SYS-053",
+    "SYS-054"
+   ]
+  },
+  {
+   "failure_mode": "FM-03",
+   "doc": "Power regulator overheating, component degradation",
+   "doctor_target": "T2",
+   "criticality": 12,
+   "affected_parts": [
+    "satA.powerBoard"
+   ],
+   "downstream_parts": [
+    "satA.canIfEps",
+    "satA.canIfObc",
+    "satA.epsCtrl",
+    "satA.gnss",
+    "satA.imu",
+    "satA.ina1",
+    "satA.ina2",
+    "satA.loadSwitches",
+    "satA.mainConnectors",
+    "satA.obc",
+    "satA.payload",
+    "satA.radio",
+    "satA.storage",
+    "satA.thermalCam"
+   ],
+   "functions_at_risk": [
+    "F1_1",
+    "F1_2",
+    "F1_3",
+    "F1_4",
+    "F1_5",
+    "F2_1",
+    "F2_2",
+    "F2_3",
+    "F3_1",
+    "F3_3",
+    "F3_4",
+    "F3_5",
+    "F4_1",
+    "F4_2",
+    "F4_3",
+    "F4_4",
+    "F4_5",
+    "F4_6",
+    "F5_1",
+    "F5_2",
+    "F5_3",
+    "F5_5",
+    "F6_2",
+    "F6_3",
+    "F6_4",
+    "F7_1",
+    "F7_2",
+    "F7_3",
+    "F7_4",
+    "F7_5"
+   ],
+   "requirements_at_risk": [
+    "SYS-001",
+    "SYS-002",
+    "SYS-003",
+    "SYS-004",
+    "SYS-006",
+    "SYS-007",
+    "SYS-010",
+    "SYS-012",
+    "SYS-013",
+    "SYS-014",
+    "SYS-015",
+    "SYS-016",
+    "SYS-017",
+    "SYS-018",
+    "SYS-019",
+    "SYS-030",
+    "SYS-031",
+    "SYS-033",
+    "SYS-034",
+    "SYS-036",
+    "SYS-040",
+    "SYS-041",
+    "SYS-042",
+    "SYS-043",
+    "SYS-044",
+    "SYS-045",
+    "SYS-052",
+    "SYS-053",
+    "SYS-054"
+   ]
+  },
+  {
+   "failure_mode": "FM-04",
+   "doc": "Solar string degradation or open circuit",
+   "doctor_target": "none",
+   "criticality": 9,
+   "affected_parts": [
+    "satA.solarArray"
+   ],
+   "downstream_parts": [
+    "satA.canIfEps",
+    "satA.canIfObc",
+    "satA.epsCtrl",
+    "satA.gnss",
+    "satA.imu",
+    "satA.ina1",
+    "satA.ina2",
+    "satA.loadSwitches",
+    "satA.mainConnectors",
+    "satA.obc",
+    "satA.payload",
+    "satA.powerBoard",
+    "satA.radio",
+    "satA.storage",
+    "satA.thermalCam"
+   ],
+   "functions_at_risk": [
+    "F1_1",
+    "F1_2",
+    "F1_3",
+    "F1_4",
+    "F1_5",
+    "F2_1",
+    "F2_2",
+    "F2_3",
+    "F3_1",
+    "F3_3",
+    "F3_4",
+    "F3_5",
+    "F4_1",
+    "F4_2",
+    "F4_3",
+    "F4_4",
+    "F4_5",
+    "F4_6",
+    "F5_1",
+    "F5_2",
+    "F5_3",
+    "F5_5",
+    "F6_1",
+    "F6_2",
+    "F6_3",
+    "F6_4",
+    "F7_1",
+    "F7_2",
+    "F7_3",
+    "F7_4",
+    "F7_5"
+   ],
+   "requirements_at_risk": [
+    "SYS-001",
+    "SYS-002",
+    "SYS-003",
+    "SYS-004",
+    "SYS-006",
+    "SYS-007",
+    "SYS-010",
+    "SYS-012",
+    "SYS-013",
+    "SYS-014",
+    "SYS-015",
+    "SYS-016",
+    "SYS-017",
+    "SYS-018",
+    "SYS-019",
+    "SYS-030",
+    "SYS-031",
+    "SYS-033",
+    "SYS-034",
+    "SYS-036",
+    "SYS-040",
+    "SYS-041",
+    "SYS-042",
+    "SYS-043",
+    "SYS-044",
+    "SYS-045",
+    "SYS-050",
+    "SYS-052",
+    "SYS-053",
+    "SYS-054"
+   ]
+  },
+  {
+   "failure_mode": "FM-05",
+   "doc": "Radio power amplifier overheating, output drop",
+   "doctor_target": "T3",
+   "criticality": 12,
+   "affected_parts": [
+    "satA.radio"
+   ],
+   "downstream_parts": [],
+   "functions_at_risk": [
+    "F1_1",
+    "F1_2",
+    "F1_3"
+   ],
+   "requirements_at_risk": [
+    "SYS-001",
+    "SYS-006",
+    "SYS-036"
+   ]
+  },
+  {
+   "failure_mode": "FM-06",
+   "doc": "High-resistance connection (loose connector, cracked joint)",
+   "doctor_target": "T4",
+   "criticality": 12,
+   "affected_parts": [
+    "satA.mainConnectors"
+   ],
+   "downstream_parts": [
+    "satA.canIfEps",
+    "satA.canIfObc",
+    "satA.epsCtrl",
+    "satA.gnss",
+    "satA.imu",
+    "satA.ina1",
+    "satA.ina2",
+    "satA.loadSwitches",
+    "satA.obc",
+    "satA.payload",
+    "satA.radio",
+    "satA.storage",
+    "satA.thermalCam"
+   ],
+   "functions_at_risk": [
+    "F1_1",
+    "F1_2",
+    "F1_3",
+    "F1_4",
+    "F1_5",
+    "F2_1",
+    "F2_2",
+    "F2_3",
+    "F3_1",
+    "F3_3",
+    "F3_4",
+    "F3_5",
+    "F4_1",
+    "F4_2",
+    "F4_3",
+    "F4_4",
+    "F4_5",
+    "F4_6",
+    "F5_1",
+    "F5_2",
+    "F5_3",
+    "F5_5",
+    "F6_3",
+    "F6_4",
+    "F7_1",
+    "F7_2",
+    "F7_3",
+    "F7_4",
+    "F7_5"
+   ],
+   "requirements_at_risk": [
+    "SYS-001",
+    "SYS-002",
+    "SYS-003",
+    "SYS-004",
+    "SYS-006",
+    "SYS-007",
+    "SYS-010",
+    "SYS-012",
+    "SYS-013",
+    "SYS-014",
+    "SYS-015",
+    "SYS-016",
+    "SYS-017",
+    "SYS-018",
+    "SYS-019",
+    "SYS-030",
+    "SYS-031",
+    "SYS-033",
+    "SYS-034",
+    "SYS-036",
+    "SYS-040",
+    "SYS-041",
+    "SYS-042",
+    "SYS-043",
+    "SYS-044",
+    "SYS-045",
+    "SYS-053",
+    "SYS-054"
+   ]
+  },
+  {
+   "failure_mode": "FM-07",
+   "doc": "Main computer latch-up",
+   "doctor_target": "none",
+   "criticality": 8,
+   "affected_parts": [
+    "satA.obc"
+   ],
+   "downstream_parts": [
+    "satA.imu",
+    "satA.storage"
+   ],
+   "functions_at_risk": [
+    "F1_4",
+    "F1_5",
+    "F2_1",
+    "F2_2",
+    "F2_3",
+    "F3_4",
+    "F3_5",
+    "F5_1",
+    "F5_2",
+    "F5_3",
+    "F5_5",
+    "F7_1",
+    "F7_2"
+   ],
+   "requirements_at_risk": [
+    "SYS-002",
+    "SYS-003",
+    "SYS-004",
+    "SYS-007",
+    "SYS-030",
+    "SYS-031",
+    "SYS-033",
+    "SYS-034",
+    "SYS-040",
+    "SYS-044"
+   ]
+  },
+  {
+   "failure_mode": "FM-08",
+   "doc": "Memory bit flips",
+   "doctor_target": "none",
+   "criticality": 9,
+   "affected_parts": [
+    "satA.storage"
+   ],
+   "downstream_parts": [],
+   "functions_at_risk": [
+    "F2_1",
+    "F2_3"
+   ],
+   "requirements_at_risk": [
+    "SYS-002",
+    "SYS-007"
+   ]
+  },
+  {
+   "failure_mode": "FM-09",
+   "doc": "Software hang or crash",
+   "doctor_target": "none",
+   "criticality": 9,
+   "affected_parts": [
+    "satA.obc"
+   ],
+   "downstream_parts": [
+    "satA.imu",
+    "satA.storage"
+   ],
+   "functions_at_risk": [
+    "F1_4",
+    "F1_5",
+    "F2_1",
+    "F2_2",
+    "F2_3",
+    "F3_4",
+    "F3_5",
+    "F5_1",
+    "F5_2",
+    "F5_3",
+    "F5_5",
+    "F7_1",
+    "F7_2"
+   ],
+   "requirements_at_risk": [
+    "SYS-002",
+    "SYS-003",
+    "SYS-004",
+    "SYS-007",
+    "SYS-030",
+    "SYS-031",
+    "SYS-033",
+    "SYS-034",
+    "SYS-040",
+    "SYS-044"
+   ]
+  },
+  {
+   "failure_mode": "FM-10",
+   "doc": "Temperature sensor stuck or wrong",
+   "doctor_target": "none",
+   "criticality": 6,
+   "affected_parts": [
+    "satA.tBatt",
+    "satA.tPower",
+    "satA.tRadio"
+   ],
+   "downstream_parts": [],
+   "functions_at_risk": [
+    "F3_4"
+   ],
+   "requirements_at_risk": [
+    "SYS-012",
+    "SYS-053"
+   ]
+  },
+  {
+   "failure_mode": "FM-11",
+   "doc": "Camera gives no image or a bad image",
+   "doctor_target": "none",
+   "criticality": 6,
+   "affected_parts": [
+    "satA.thermalCam",
+    "satA.payload.visCam"
+   ],
+   "downstream_parts": [],
+   "functions_at_risk": [
+    "F3_1",
+    "F3_2"
+   ],
+   "requirements_at_risk": [
+    "SYS-010",
+    "SYS-011"
+   ]
+  },
+  {
+   "failure_mode": "FM-12",
+   "doc": "CAN bus errors or bus-off",
+   "doctor_target": "none",
+   "criticality": 8,
+   "affected_parts": [
+    "satA.canIfObc",
+    "satA.canIfEps"
+   ],
+   "downstream_parts": [],
+   "functions_at_risk": [
+    "F7_5"
+   ],
+   "requirements_at_risk": [
+    "SYS-042"
+   ]
+  },
+  {
+   "failure_mode": "FM-13",
+   "doc": "Antenna or RF cable damage",
+   "doctor_target": "none",
+   "criticality": 6,
+   "affected_parts": [
+    "satA.antenna"
+   ],
+   "downstream_parts": [],
+   "functions_at_risk": [],
+   "requirements_at_risk": []
+  },
+  {
+   "failure_mode": "FM-14",
+   "doc": "Structure part or fastener loosens",
+   "doctor_target": "none",
+   "criticality": 3,
+   "affected_parts": [
+    "satA.structure"
+   ],
+   "downstream_parts": [],
+   "functions_at_risk": [
+    "F8_1",
+    "F8_2"
+   ],
+   "requirements_at_risk": [
+    "SYS-060",
+    "SYS-061",
+    "SYS-062",
+    "SYS-063"
+   ]
+  }
+ ],
+ "Q3": [
+  {
+   "failure_mode": "FM-01",
+   "doctor_target": "T1",
+   "part": "satA.battery",
+   "observers": [
+    "satA.thermalCam",
+    "satA.payload.visCam",
+    "satA.ina1",
+    "satA.tBatt"
+   ],
+   "signal_kinds": [
+    "electrical",
+    "temperature",
+    "thermal image",
+    "visible image"
+   ],
+   "fusion_possible": true
+  },
+  {
+   "failure_mode": "FM-02",
+   "doctor_target": "T1",
+   "part": "satA.battery",
+   "observers": [
+    "satA.thermalCam",
+    "satA.payload.visCam",
+    "satA.ina1",
+    "satA.tBatt"
+   ],
+   "signal_kinds": [
+    "electrical",
+    "temperature",
+    "thermal image",
+    "visible image"
+   ],
+   "fusion_possible": true
+  },
+  {
+   "failure_mode": "FM-03",
+   "doctor_target": "T2",
+   "part": "satA.powerBoard",
+   "observers": [
+    "satA.thermalCam",
+    "satA.payload.visCam",
+    "satA.ina1",
+    "satA.tPower"
+   ],
+   "signal_kinds": [
+    "electrical",
+    "temperature",
+    "thermal image",
+    "visible image"
+   ],
+   "fusion_possible": true
+  },
+  {
+   "failure_mode": "FM-04",
+   "doctor_target": "none",
+   "part": "satA.solarArray",
+   "observers": [
+    "satA.ina1"
+   ],
+   "signal_kinds": [
+    "electrical"
+   ],
+   "fusion_possible": false
+  },
+  {
+   "failure_mode": "FM-05",
+   "doctor_target": "T3",
+   "part": "satA.radio",
+   "observers": [
+    "satA.thermalCam",
+    "satA.payload.visCam",
+    "satA.ina2",
+    "satA.tRadio",
+    "ground.missionControl"
+   ],
+   "signal_kinds": [
+    "electrical",
+    "ground link",
+    "temperature",
+    "thermal image",
+    "visible image"
+   ],
+   "fusion_possible": true
+  },
+  {
+   "failure_mode": "FM-06",
+   "doctor_target": "T4",
+   "part": "satA.mainConnectors",
+   "observers": [
+    "satA.thermalCam",
+    "satA.payload.visCam",
+    "satA.ina1",
+    "satA.ina2"
+   ],
+   "signal_kinds": [
+    "electrical",
+    "thermal image",
+    "visible image"
+   ],
+   "fusion_possible": true
+  },
+  {
+   "failure_mode": "FM-07",
+   "doctor_target": "none",
+   "part": "satA.obc",
+   "observers": [
+    "satA.ina2"
+   ],
+   "signal_kinds": [
+    "electrical"
+   ],
+   "fusion_possible": false
+  },
+  {
+   "failure_mode": "FM-08",
+   "doctor_target": "none",
+   "part": "satA.storage",
+   "observers": [],
+   "signal_kinds": [],
+   "fusion_possible": false
+  },
+  {
+   "failure_mode": "FM-09",
+   "doctor_target": "none",
+   "part": "satA.obc",
+   "observers": [
+    "satA.ina2"
+   ],
+   "signal_kinds": [
+    "electrical"
+   ],
+   "fusion_possible": false
+  },
+  {
+   "failure_mode": "FM-10",
+   "doctor_target": "none",
+   "part": "satA.tBatt",
+   "observers": [],
+   "signal_kinds": [],
+   "fusion_possible": false
+  },
+  {
+   "failure_mode": "FM-10",
+   "doctor_target": "none",
+   "part": "satA.tPower",
+   "observers": [],
+   "signal_kinds": [],
+   "fusion_possible": false
+  },
+  {
+   "failure_mode": "FM-10",
+   "doctor_target": "none",
+   "part": "satA.tRadio",
+   "observers": [],
+   "signal_kinds": [],
+   "fusion_possible": false
+  },
+  {
+   "failure_mode": "FM-11",
+   "doctor_target": "none",
+   "part": "satA.thermalCam",
+   "observers": [],
+   "signal_kinds": [],
+   "fusion_possible": false
+  },
+  {
+   "failure_mode": "FM-11",
+   "doctor_target": "none",
+   "part": "satA.payload.visCam",
+   "observers": [],
+   "signal_kinds": [],
+   "fusion_possible": false
+  },
+  {
+   "failure_mode": "FM-12",
+   "doctor_target": "none",
+   "part": "satA.canIfObc",
+   "observers": [],
+   "signal_kinds": [],
+   "fusion_possible": false
+  },
+  {
+   "failure_mode": "FM-12",
+   "doctor_target": "none",
+   "part": "satA.canIfEps",
+   "observers": [],
+   "signal_kinds": [],
+   "fusion_possible": false
+  },
+  {
+   "failure_mode": "FM-13",
+   "doctor_target": "none",
+   "part": "satA.antenna",
+   "observers": [
+    "ground.missionControl"
+   ],
+   "signal_kinds": [
+    "ground link"
+   ],
+   "fusion_possible": false
+  },
+  {
+   "failure_mode": "FM-14",
+   "doctor_target": "none",
+   "part": "satA.structure",
+   "observers": [
+    "satA.payload.visCam"
+   ],
+   "signal_kinds": [
+    "visible image"
+   ],
+   "fusion_possible": false
+  }
+ ],
+ "Q4": [
+  {
+   "function": "F1.1",
+   "doc": "Receive messages from user nodes",
+   "sat_A": true,
+   "sat_B": true
+  },
+  {
+   "function": "F1.2",
+   "doc": "Send messages to user nodes",
+   "sat_A": true,
+   "sat_B": true
+  },
+  {
+   "function": "F1.3",
+   "doc": "Downlink messages, health reports and housekeeping",
+   "sat_A": true,
+   "sat_B": true
+  },
+  {
+   "function": "F1.4",
+   "doc": "Receive and check telecommands",
+   "sat_A": true,
+   "sat_B": true
+  },
+  {
+   "function": "F1.5",
+   "doc": "Adapt the spreading factor to link quality",
+   "sat_A": true,
+   "sat_B": true
+  },
+  {
+   "function": "F2.1",
+   "doc": "Store messages with unique IDs in non-volatile memory",
+   "sat_A": true,
+   "sat_B": true
+  },
+  {
+   "function": "F2.2",
+   "doc": "Track delivery state and acknowledgements",
+   "sat_A": true,
+   "sat_B": true
+  },
+  {
+   "function": "F2.3",
+   "doc": "Keep messages safe across resets and power loss",
+   "sat_A": true,
+   "sat_B": true
+  },
+  {
+   "function": "F5.1",
+   "doc": "Decide when to start a handover",
+   "sat_A": true,
+   "sat_B": false
+  },
+  {
+   "function": "F5.2",
+   "doc": "Transfer undelivered messages and user list",
+   "sat_A": true,
+   "sat_B": true
+  },
+  {
+   "function": "F5.3",
+   "doc": "Resume an interrupted transfer",
+   "sat_A": true,
+   "sat_B": true
+  },
+  {
+   "function": "F5.4",
+   "doc": "Announce the new serving satellite",
+   "sat_A": false,
+   "sat_B": true
+  },
+  {
+   "function": "F5.5",
+   "doc": "Enter safe mode after a confirmed transfer",
+   "sat_A": true,
+   "sat_B": false
+  }
+ ],
+ "Q5": {
+  "states": [
+   "boot",
+   "comms",
+   "doctor",
+   "handover",
+   "nominal",
+   "safe"
+  ],
+  "reachable_from_boot": [
+   "boot",
+   "comms",
+   "doctor",
+   "handover",
+   "nominal",
+   "safe"
+  ],
+  "unreachable": [],
+  "path_to_safe": {
+   "boot": true,
+   "comms": true,
+   "doctor": true,
+   "handover": true,
+   "nominal": true,
+   "safe": true
+  },
+  "exits_from_safe": [
+   "nominal"
+  ],
+  "transitions": [
+   {
+    "from": "boot",
+    "to": "safe",
+    "trigger": "BootDone"
+   },
+   {
+    "from": "safe",
+    "to": "nominal",
+    "trigger": "RecoverCmd"
+   },
+   {
+    "from": "nominal",
+    "to": "comms",
+    "trigger": "PassStart"
+   },
+   {
+    "from": "nominal",
+    "to": "doctor",
+    "trigger": "DoctorTimer"
+   },
+   {
+    "from": "nominal",
+    "to": "handover",
+    "trigger": "TtfBelowThreshold"
+   },
+   {
+    "from": "nominal",
+    "to": "safe",
+    "trigger": "CriticalFault"
+   },
+   {
+    "from": "comms",
+    "to": "nominal",
+    "trigger": "PassEnd"
+   },
+   {
+    "from": "comms",
+    "to": "handover",
+    "trigger": "TtfBelowThreshold"
+   },
+   {
+    "from": "comms",
+    "to": "safe",
+    "trigger": "CriticalFault"
+   },
+   {
+    "from": "doctor",
+    "to": "nominal",
+    "trigger": "DoctorDone"
+   },
+   {
+    "from": "doctor",
+    "to": "handover",
+    "trigger": "TtfBelowThreshold"
+   },
+   {
+    "from": "doctor",
+    "to": "safe",
+    "trigger": "CriticalFault"
+   },
+   {
+    "from": "handover",
+    "to": "safe",
+    "trigger": "CriticalFault"
+   }
+  ]
+ }
+}
