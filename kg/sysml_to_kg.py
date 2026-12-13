@@ -27,6 +27,7 @@ OUT = os.path.join(ROOT, "results", "kg")
 
 KEYWORDS_DEF = {"part def": "PartDef", "port def": "PortDef", "item def": "ItemDef",
                 "occurrence def": "OccurrenceDef", "state def": "StateDef", "action def": "ActionDef",
+                "requirement def": "RequirementDef", "verification def": "VerificationDef",
                 "attribute def": "AttributeDef"}
 
 
@@ -119,10 +120,11 @@ def parse_files(paths):
                             "action": "Function", "state": "State", "exhibit state": "StateMachine"}[kw]
                     created = m.add(child_id(scope, name, scope_kind), kind, name, scope, typ)
             if not created:
-                mr = re.match(r"^requirement <'([\w-]+)'> (\w+)$", s)
+                mr = re.match(r"^(requirement|verification) <'([\w-]+)'> (\w+)(?:\s*:\s*([\w:]+))?$", s)
                 if mr:
-                    created = m.add(child_id(scope, mr.group(2), scope_kind), "Requirement",
-                                    mr.group(2), scope, short=mr.group(1))
+                    kind = "Requirement" if mr.group(1) == "requirement" else "Verification"
+                    created = m.add(child_id(scope, mr.group(3), scope_kind), kind,
+                                    mr.group(3), scope, typ=mr.group(4), short=mr.group(2))
             if created:
                 if scope:
                     m.rels.append(("CONTAINS", scope, created, None, {}))
@@ -135,6 +137,13 @@ def parse_files(paths):
                 m.elements[scope]["attrs"][ma.group(1)] = ma.group(2)
                 continue
             if re.match(r"^attribute \w+\s*:\s*\w+$", s):
+                continue
+            if s == "objective" and delim == "{":
+                stack.append(None)
+                continue
+            mv = re.match(r"^verify ([\w.:]+)$", s)
+            if mv:
+                m.rels.append(("VERIFIES", scope, mv.group(1), scope, {}))
                 continue
             mc = re.match(r"^connect ([\w.:]+) to ([\w.:]+)$", s)
             if mc:
@@ -339,6 +348,18 @@ def run_queries(g):
                  "unreachable": sorted(set(states) - set(reach)),
                  "path_to_safe": to_safe, "exits_from_safe": safe_out,
                  "transitions": [{"from": u, "to": v, "trigger": d["trigger"]} for u, v, d in sg.edges(data=True)]}
+    # Q6 verification coverage and full chain requirement -> part -> verification
+    unverified = sorted(short(g, r) for r in syss if not in_by(g, r, "VERIFIES"))
+    vers = nodes(g, "Verification")
+    by_status = defaultdict(int)
+    by_phase = defaultdict(int)
+    for v in vers:
+        by_status[g.nodes[v].get("attr_status", "?")] += 1
+        by_phase[g.nodes[v].get("attr_phase", "?")] += 1
+    chain_ok = [r for r in syss if in_by(g, r, "SATISFIES") and in_by(g, r, "VERIFIES") and out_by(g, r, "DERIVES_FROM")]
+    res["Q6"] = {"verifications": len(vers), "sys_without_verification": unverified,
+                 "by_status": dict(by_status), "by_phase": dict(sorted(by_phase.items())),
+                 "complete_chains": len(chain_ok), "system_requirements": len(syss)}
     return res
 
 
@@ -423,6 +444,15 @@ def write_report(g, res, errors):
           f"| Unreachable from boot | {', '.join(q5['unreachable']) or 'none'} |",
           f"| Modes with no path to safe | {', '.join(s for s, ok in q5['path_to_safe'].items() if not ok) or 'none'} |",
           f"| Ways out of safe mode | {', '.join(q5['exits_from_safe']) or 'none'} |", ""]
+    q6 = res["Q6"]
+    L += ["## Q6 Verification coverage", "",
+          "| Check | Result |", "|---|---|",
+          f"| Verification activities | {q6['verifications']} |",
+          f"| System requirements with no verification | {', '.join(q6['sys_without_verification']) or 'none'} |",
+          f"| Complete chains (mission requirement -> system requirement -> part -> verification) | "
+          f"{q6['complete_chains']} of {q6['system_requirements']} |",
+          f"| By status | {', '.join(f'{k}: {v}' for k, v in q6['by_status'].items())} |",
+          f"| By phase | {', '.join(f'{k}: {v}' for k, v in q6['by_phase'].items())} |", ""]
     open(os.path.join(OUT, "query_results.md"), "w").write("\n".join(L) + "\n")
 
 

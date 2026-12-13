@@ -1,0 +1,7 @@
+SysML v2 check with the official pilot implementation (jupyter-sysml-kernel 0.64.0, conda-forge)
+Command: java -cp jupyter-sysml-kernel-0.64.0-all.jar kg/CheckSysml.java sysml.library model/requirements.sysml model/system.sysml model/verification.sysml
+Date: 14 December 2026
+
+model/requirements.sysml: 0 syntax errors, 0 semantic errors, 0 warnings
+model/system.sysml: 0 syntax errors, 0 semantic errors, 0 warnings
+model/verification.sysml: 0 syntax errors, 0 semantic errors, 0 warnings

@@ -5,578 +5,594 @@
  "nodes": [
   {
    "label": "Package",
-   "name": "Requirements",
+   "name": "SatRequirements",
    "short": "",
    "type": "",
    "doc": "",
-   "id": "Requirements"
+   "id": "SatRequirements"
+  },
+  {
+   "label": "RequirementDef",
+   "name": "MissionRequirement",
+   "short": "",
+   "type": "",
+   "doc": "",
+   "id": "SatRequirements::MissionRequirement"
+  },
+  {
+   "label": "RequirementDef",
+   "name": "SystemRequirement",
+   "short": "",
+   "type": "",
+   "doc": "",
+   "id": "SatRequirements::SystemRequirement"
   },
   {
    "label": "Requirement",
    "name": "MR_01",
    "short": "MR-01",
-   "type": "",
+   "type": "MissionRequirement",
    "doc": "The mission shall provide store-and-forward messaging between ground user nodes and a ground station through the satellite.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::MR_01"
+   "id": "SatRequirements::MR_01"
   },
   {
    "label": "Requirement",
    "name": "MR_02",
    "short": "MR-02",
-   "type": "",
+   "type": "MissionRequirement",
    "doc": "At least 99 % of messages accepted by the satellite shall be delivered in the demonstration, with no message lost while the satellite is healthy.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::MR_02"
+   "id": "SatRequirements::MR_02"
   },
   {
    "label": "Requirement",
    "name": "MR_03",
    "short": "MR-03",
-   "type": "",
+   "type": "MissionRequirement",
    "doc": "The mission shall show in simulation a 5G/6G NTN constellation with beams and satellite-to-satellite handover, with measured coverage and delay.",
    "attr_verificationMethod": "A",
-   "id": "Requirements::MR_03"
+   "id": "SatRequirements::MR_03"
   },
   {
    "label": "Requirement",
    "name": "MR_04",
    "short": "MR-04",
-   "type": "",
+   "type": "MissionRequirement",
    "doc": "The satellite shall predict onboard the failure of the target parts T1 to T4 (see section 4) by fusing visible images, thermal images and telemetry.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::MR_04"
+   "id": "SatRequirements::MR_04"
   },
   {
    "label": "Requirement",
    "name": "MR_05",
    "short": "MR-05",
-   "type": "",
+   "type": "MissionRequirement",
    "doc": "Health information shall be downlinked as small reports of at most 64 bytes; raw video shall not be downlinked.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::MR_05"
+   "id": "SatRequirements::MR_05"
   },
   {
    "label": "Requirement",
    "name": "MR_06",
    "short": "MR-06",
-   "type": "",
+   "type": "MissionRequirement",
    "doc": "On a predicted failure, the satellite shall hand over its stored messages and its user list to another satellite before the failure, with zero message loss in the demonstration.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::MR_06"
+   "id": "SatRequirements::MR_06"
   },
   {
    "label": "Requirement",
    "name": "MR_07",
    "short": "MR-07",
-   "type": "",
+   "type": "MissionRequirement",
    "doc": "The mission shall compare (a) proactive with reactive handover and (b) the fusion doctor with a telemetry-only baseline, on the same data.",
    "attr_verificationMethod": "A",
-   "id": "Requirements::MR_07"
+   "id": "SatRequirements::MR_07"
   },
   {
    "label": "Requirement",
    "name": "MR_08",
    "short": "MR-08",
-   "type": "",
+   "type": "MissionRequirement",
    "doc": "The satellite shall follow the 3U CubeSat form factor and mass limit of the CubeSat Design Specification Rev. 14.1.",
    "attr_verificationMethod": "I",
-   "id": "Requirements::MR_08"
+   "id": "SatRequirements::MR_08"
   },
   {
    "label": "Requirement",
    "name": "MR_09",
    "short": "MR-09",
-   "type": "",
+   "type": "MissionRequirement",
    "doc": "Mission analysis shall use a 500 km circular sun-synchronous orbit with the descending node at 10:30 local time.",
    "attr_verificationMethod": "R",
-   "id": "Requirements::MR_09"
+   "id": "SatRequirements::MR_09"
   },
   {
    "label": "Requirement",
    "name": "MR_10",
    "short": "MR-10",
-   "type": "",
+   "type": "MissionRequirement",
    "doc": "The hardware cost of the engineering model, ground station and tools shall not exceed 750 EUR.",
    "attr_verificationMethod": "R",
-   "id": "Requirements::MR_10"
+   "id": "SatRequirements::MR_10"
   },
   {
    "label": "Requirement",
    "name": "MR_11",
    "short": "MR-11",
-   "type": "",
+   "type": "MissionRequirement",
    "doc": "The project shall follow the tailored ECSS phases, with every phase document and review stored in the repository.",
    "attr_verificationMethod": "R",
-   "id": "Requirements::MR_11"
+   "id": "SatRequirements::MR_11"
   },
   {
    "label": "Requirement",
    "name": "MR_12",
    "short": "MR-12",
-   "type": "",
+   "type": "MissionRequirement",
    "doc": "No test shall put people at risk; in particular, LiPo batteries shall never be heated or damaged on purpose.",
    "attr_verificationMethod": "R",
-   "id": "Requirements::MR_12"
+   "id": "SatRequirements::MR_12"
   },
   {
    "label": "Requirement",
    "name": "SYS_001",
    "short": "SYS-001",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "The satellite shall communicate with ground nodes using LoRa in the 868 MHz band (SX1262 transceiver).",
    "attr_verificationMethod": "I",
-   "id": "Requirements::SYS_001"
+   "id": "SatRequirements::SYS_001"
   },
   {
    "label": "Requirement",
    "name": "SYS_002",
    "short": "SYS-002",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "The satellite shall store at least 10,000 messages of up to 64 bytes in non-volatile memory.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_002"
+   "id": "SatRequirements::SYS_002"
   },
   {
    "label": "Requirement",
    "name": "SYS_003",
    "short": "SYS-003",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "Every message shall have a unique ID and be acknowledged end to end.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_003"
+   "id": "SatRequirements::SYS_003"
   },
   {
    "label": "Requirement",
    "name": "SYS_004",
    "short": "SYS-004",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "The radio shall select the spreading factor (SF7 to SF12) according to link quality.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_004"
+   "id": "SatRequirements::SYS_004"
   },
   {
    "label": "Requirement",
    "name": "SYS_005",
    "short": "SYS-005",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "Ground devices shall respect EU short-range device limits: 25 mW ERP and 1 % duty cycle in 868.0 to 868.6 MHz, or 500 mW ERP and 10 % duty cycle in 869.4 to 869.65 MHz.",
    "attr_verificationMethod": "R",
-   "id": "Requirements::SYS_005"
+   "id": "SatRequirements::SYS_005"
   },
   {
    "label": "Requirement",
    "name": "SYS_006",
    "short": "SYS-006",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "The receiver chain shall tolerate a frequency offset of at least plus or minus 25 kHz (orbit Doppler is about plus or minus 20 kHz).",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_006"
+   "id": "SatRequirements::SYS_006"
   },
   {
    "label": "Requirement",
    "name": "SYS_007",
    "short": "SYS-007",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "Stored messages and their delivery state shall survive a reset or power loss.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_007"
+   "id": "SatRequirements::SYS_007"
   },
   {
    "label": "Requirement",
    "name": "SYS_010",
    "short": "SYS-010",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "The thermal camera shall capture 32 x 24 pixel frames at 0.5 Hz or faster during each doctor window.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_010"
+   "id": "SatRequirements::SYS_010"
   },
   {
    "label": "Requirement",
    "name": "SYS_011",
    "short": "SYS-011",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "The visible camera shall capture images of the internal boards at 96 x 96 pixels grayscale or better.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_011"
+   "id": "SatRequirements::SYS_011"
   },
   {
    "label": "Requirement",
    "name": "SYS_012",
    "short": "SYS-012",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "Telemetry shall include voltage and current of at least 6 power lines at 1 Hz or faster, and temperature at 3 or more points.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_012"
+   "id": "SatRequirements::SYS_012"
   },
   {
    "label": "Requirement",
    "name": "SYS_013",
    "short": "SYS-013",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "The doctor shall run at least once every 10 minutes.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_013"
+   "id": "SatRequirements::SYS_013"
   },
   {
    "label": "Requirement",
    "name": "SYS_014",
    "short": "SYS-014",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "One doctor inference shall take at most 2 s on the payload computer, with a model of at most 500 KB (int8).",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_014"
+   "id": "SatRequirements::SYS_014"
   },
   {
    "label": "Requirement",
    "name": "SYS_015",
    "short": "SYS-015",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "For T1 to T4, the doctor shall reach a recall of at least 90 % with at most 5 % false alarms on the held-out test set.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_015"
+   "id": "SatRequirements::SYS_015"
   },
   {
    "label": "Requirement",
    "name": "SYS_016",
    "short": "SYS-016",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "The doctor shall warn before the failure threshold is reached: at least 5 minutes ahead in accelerated bench tests and at least one orbit (95 min) ahead in simulation.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_016"
+   "id": "SatRequirements::SYS_016"
   },
   {
    "label": "Requirement",
    "name": "SYS_017",
    "short": "SYS-017",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "Each health report shall be at most 64 bytes and contain: fault class, affected part, confidence and predicted time to failure.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_017"
+   "id": "SatRequirements::SYS_017"
   },
   {
    "label": "Requirement",
    "name": "SYS_018",
    "short": "SYS-018",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "The doctor model shall be updatable from the ground, with a CRC check and automatic rollback to the previous model on failure.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_018"
+   "id": "SatRequirements::SYS_018"
   },
   {
    "label": "Requirement",
    "name": "SYS_019",
    "short": "SYS-019",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "If a camera fails, the doctor shall continue in telemetry-only mode and report the degraded state.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_019"
+   "id": "SatRequirements::SYS_019"
   },
   {
    "label": "Requirement",
    "name": "SYS_020",
    "short": "SYS-020",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "A telemetry-only baseline model shall be trained and evaluated on the same data as the fusion model.",
    "attr_verificationMethod": "A",
-   "id": "Requirements::SYS_020"
+   "id": "SatRequirements::SYS_020"
   },
   {
    "label": "Requirement",
    "name": "SYS_030",
    "short": "SYS-030",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "The satellite shall start a handover when the predicted time to failure falls below a configurable threshold (default: 2 orbits in simulation, 10 minutes on the bench).",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_030"
+   "id": "SatRequirements::SYS_030"
   },
   {
    "label": "Requirement",
    "name": "SYS_031",
    "short": "SYS-031",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "All undelivered messages and the user list shall be transferred to Sat B in blocks, each with a CRC and an acknowledgement.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_031"
+   "id": "SatRequirements::SYS_031"
   },
   {
    "label": "Requirement",
    "name": "SYS_032",
    "short": "SYS-032",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "After the transfer, Sat B shall announce itself to the users, and users shall switch within 60 s on the bench.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_032"
+   "id": "SatRequirements::SYS_032"
   },
   {
    "label": "Requirement",
    "name": "SYS_033",
    "short": "SYS-033",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "Sat A shall enter safe mode only after Sat B confirms the complete transfer.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_033"
+   "id": "SatRequirements::SYS_033"
   },
   {
    "label": "Requirement",
    "name": "SYS_034",
    "short": "SYS-034",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "An interrupted transfer shall resume without losing or duplicating messages (using message IDs).",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_034"
+   "id": "SatRequirements::SYS_034"
   },
   {
    "label": "Requirement",
    "name": "SYS_035",
    "short": "SYS-035",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "A reactive handover baseline shall be implemented for comparison.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_035"
+   "id": "SatRequirements::SYS_035"
   },
   {
    "label": "Requirement",
    "name": "SYS_036",
    "short": "SYS-036",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "Sat A and Sat B shall exchange handover data over a direct LoRa link in the demonstration; the simulation shall compare a direct inter-satellite link with relay through the ground station.",
    "attr_verificationMethod": "T, A",
-   "id": "Requirements::SYS_036"
+   "id": "SatRequirements::SYS_036"
   },
   {
    "label": "Requirement",
    "name": "SYS_037",
    "short": "SYS-037",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "After a takeover, Sat B shall provide the full store-and-forward service: receive, store persistently, deliver and acknowledge messages, accept telecommands and adapt the spreading factor.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_037"
+   "id": "SatRequirements::SYS_037"
   },
   {
    "label": "Requirement",
    "name": "SYS_040",
    "short": "SYS-040",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "The satellite shall have the modes Safe, Nominal, Comms, Doctor and Handover, with defined transitions.",
    "attr_verificationMethod": "R, T",
-   "id": "Requirements::SYS_040"
+   "id": "SatRequirements::SYS_040"
   },
   {
    "label": "Requirement",
    "name": "SYS_041",
    "short": "SYS-041",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "An independent controller (the EPS controller) shall reset a hung main computer within 5 s, using a heartbeat over CAN.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_041"
+   "id": "SatRequirements::SYS_041"
   },
   {
    "label": "Requirement",
    "name": "SYS_042",
    "short": "SYS-042",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "The main computer and the EPS controller shall communicate over CAN bus; the payload computer shall connect to the main computer over UART.",
    "attr_verificationMethod": "I, T",
-   "id": "Requirements::SYS_042"
+   "id": "SatRequirements::SYS_042"
   },
   {
    "label": "Requirement",
    "name": "SYS_043",
    "short": "SYS-043",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "All telemetry shall carry a time stamp (GNSS time when available).",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_043"
+   "id": "SatRequirements::SYS_043"
   },
   {
    "label": "Requirement",
    "name": "SYS_044",
    "short": "SYS-044",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "Telecommands shall carry a sequence number and a CRC; invalid commands shall be rejected.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_044"
+   "id": "SatRequirements::SYS_044"
   },
   {
    "label": "Requirement",
    "name": "SYS_045",
    "short": "SYS-045",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "An over-current on a power line shall be detected and the line power-cycled within 100 ms.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_045"
+   "id": "SatRequirements::SYS_045"
   },
   {
    "label": "Requirement",
    "name": "SYS_050",
    "short": "SYS-050",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "In the orbit design case, orbit-average generated power shall exceed the orbit-average load by at least 20 %.",
    "attr_verificationMethod": "A",
-   "id": "Requirements::SYS_050"
+   "id": "SatRequirements::SYS_050"
   },
   {
    "label": "Requirement",
    "name": "SYS_051",
    "short": "SYS-051",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "Battery depth of discharge per eclipse shall stay below 20 % in the orbit design case.",
    "attr_verificationMethod": "A",
-   "id": "Requirements::SYS_051"
+   "id": "SatRequirements::SYS_051"
   },
   {
    "label": "Requirement",
    "name": "SYS_052",
    "short": "SYS-052",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "The battery shall have over-voltage, under-voltage and over-current protection.",
    "attr_verificationMethod": "I, T",
-   "id": "Requirements::SYS_052"
+   "id": "SatRequirements::SYS_052"
   },
   {
    "label": "Requirement",
    "name": "SYS_053",
    "short": "SYS-053",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "Battery voltage, current and temperature shall be measured.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_053"
+   "id": "SatRequirements::SYS_053"
   },
   {
    "label": "Requirement",
    "name": "SYS_054",
    "short": "SYS-054",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "The payload, radio, GNSS and thermal camera power lines shall be switchable by the EPS controller.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_054"
+   "id": "SatRequirements::SYS_054"
   },
   {
    "label": "Requirement",
    "name": "SYS_060",
    "short": "SYS-060",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "The satellite shall fit the 3U envelope of 100 x 100 x 340.5 mm.",
    "attr_verificationMethod": "I",
-   "id": "Requirements::SYS_060"
+   "id": "SatRequirements::SYS_060"
   },
   {
    "label": "Requirement",
    "name": "SYS_061",
    "short": "SYS-061",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "The total mass shall stay below 6.0 kg including margins.",
    "attr_verificationMethod": "A, I",
-   "id": "Requirements::SYS_061"
+   "id": "SatRequirements::SYS_061"
   },
   {
    "label": "Requirement",
    "name": "SYS_062",
    "short": "SYS-062",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "The cameras shall have a direct view of the battery, the power board, the radio and the main connectors.",
    "attr_verificationMethod": "I",
-   "id": "Requirements::SYS_062"
+   "id": "SatRequirements::SYS_062"
   },
   {
    "label": "Requirement",
    "name": "SYS_063",
    "short": "SYS-063",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "The battery, power board, radio and main connector block shall be mounted in one watched bay of at most 90 x 55 mm, 85 to 90 mm from the cameras.",
    "attr_verificationMethod": "I",
-   "id": "Requirements::SYS_063"
+   "id": "SatRequirements::SYS_063"
   },
   {
    "label": "Requirement",
    "name": "SYS_070",
    "short": "SYS-070",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "The ground station shall receive and transmit LoRa at SF7 to SF12.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_070"
+   "id": "SatRequirements::SYS_070"
   },
   {
    "label": "Requirement",
    "name": "SYS_071",
    "short": "SYS-071",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "Mission control software shall log every packet with a time stamp.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_071"
+   "id": "SatRequirements::SYS_071"
   },
   {
    "label": "Requirement",
    "name": "SYS_072",
    "short": "SYS-072",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "At least two user nodes shall send and receive messages.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_072"
+   "id": "SatRequirements::SYS_072"
   },
   {
    "label": "Requirement",
    "name": "SYS_073",
    "short": "SYS-073",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "For the orbit design case, the ground station antenna shall have a gain of at least 12 dBi with tracking (documented; the engineering model uses a simple antenna).",
    "attr_verificationMethod": "A",
-   "id": "Requirements::SYS_073"
+   "id": "SatRequirements::SYS_073"
   },
   {
    "label": "Requirement",
    "name": "SYS_080",
    "short": "SYS-080",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "An orbit and contact window simulation shall give passes, durations and eclipses for the reference orbit.",
    "attr_verificationMethod": "A",
-   "id": "Requirements::SYS_080"
+   "id": "SatRequirements::SYS_080"
   },
   {
    "label": "Requirement",
    "name": "SYS_081",
    "short": "SYS-081",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "A constellation simulation shall compute NTN coverage, delay and handover events.",
    "attr_verificationMethod": "A",
-   "id": "Requirements::SYS_081"
+   "id": "SatRequirements::SYS_081"
   },
   {
    "label": "Requirement",
    "name": "SYS_082",
    "short": "SYS-082",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "A digital twin shall run the flight software against simulated sensors and orbit.",
    "attr_verificationMethod": "T",
-   "id": "Requirements::SYS_082"
+   "id": "SatRequirements::SYS_082"
   },
   {
    "label": "Requirement",
    "name": "SYS_090",
    "short": "SYS-090",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "Every requirement shall be traced to at least one verification activity in the verification matrix.",
    "attr_verificationMethod": "R",
-   "id": "Requirements::SYS_090"
+   "id": "SatRequirements::SYS_090"
   },
   {
    "label": "Requirement",
    "name": "SYS_091",
    "short": "SYS-091",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "Automated tests shall run on every push to the repository.",
    "attr_verificationMethod": "I",
-   "id": "Requirements::SYS_091"
+   "id": "SatRequirements::SYS_091"
   },
   {
    "label": "Requirement",
    "name": "SYS_092",
    "short": "SYS-092",
-   "type": "",
+   "type": "SystemRequirement",
    "doc": "The bill of materials shall list the cost of every part, and the total shall be checked against the 750 EUR limit at every review.",
    "attr_verificationMethod": "R",
-   "id": "Requirements::SYS_092"
+   "id": "SatRequirements::SYS_092"
   },
   {
    "label": "Package",
@@ -2074,7 +2090,7 @@
    "name": "solarArray",
    "short": "",
    "type": "SolarArray",
-   "doc": "",
+   "doc": "Bench power supply in the engineering model; solar array in the flight case",
    "id": "SelfHealingSat::Architecture::satB.solarArray"
   },
   {
@@ -2562,698 +2578,1657 @@
    "attr_probability": "1",
    "attr_doctorTarget": "none",
    "id": "SelfHealingSat::Reliability::FM_14"
+  },
+  {
+   "label": "Package",
+   "name": "Verification",
+   "short": "",
+   "type": "",
+   "doc": "",
+   "id": "Verification"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_001",
+   "short": "VT-001",
+   "type": "",
+   "doc": "Inspect the radio module and send test frames at 868 MHz. Pass: Frames received by the ground station.",
+   "attr_method": "I",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_001"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_002",
+   "short": "VT-002",
+   "type": "",
+   "doc": "Fill the message store with 10,000 messages of 64 bytes. Pass: All 10,000 read back with valid CRC.",
+   "attr_method": "T",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_002"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_003",
+   "short": "VT-003",
+   "type": "",
+   "doc": "Send 1,000 messages through the full chain and check IDs and acknowledgements. Pass: Every message has a unique ID and an end-to-end ACK.",
+   "attr_method": "T",
+   "attr_phase": "C, D",
+   "attr_status": "open",
+   "id": "Verification::VT_003"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_004",
+   "short": "VT-004",
+   "type": "",
+   "doc": "Attenuate the link in steps on the bench. Pass: Radio moves between SF7 and SF12 as link quality changes.",
+   "attr_method": "T",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_004"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_005",
+   "short": "VT-005",
+   "type": "",
+   "doc": "Review user node settings against EU short-range device limits. Pass: Power and duty cycle within limits for the chosen sub-band.",
+   "attr_method": "R",
+   "attr_phase": "B",
+   "attr_status": "passed (analysis done)",
+   "id": "Verification::VT_005"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_006",
+   "short": "VT-006",
+   "type": "",
+   "doc": "Transmit with a frequency offset of plus or minus 25 kHz and a drift profile. Pass: Packet error rate below 1 % at the test SF.",
+   "attr_method": "T",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_006"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_007",
+   "short": "VT-007",
+   "type": "",
+   "doc": "Cut power while messages are being stored; restart. Pass: No message lost or corrupted; delivery state kept.",
+   "attr_method": "T",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_007"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_010",
+   "short": "VT-010",
+   "type": "",
+   "doc": "Record thermal frames during a doctor window. Pass: 32 x 24 frames at 0.5 Hz or faster.",
+   "attr_method": "T",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_010"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_011",
+   "short": "VT-011",
+   "type": "",
+   "doc": "Record visible images of the watched bay. Pass: 96 x 96 grayscale or better, all four targets visible.",
+   "attr_method": "T",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_011"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_012",
+   "short": "VT-012",
+   "type": "",
+   "doc": "Log all power and temperature channels for 1 hour. Pass: 6 power lines at 1 Hz or faster, 3 temperatures.",
+   "attr_method": "T",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_012"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_013",
+   "short": "VT-013",
+   "type": "",
+   "doc": "Run nominal mode for 2 hours and log doctor runs. Pass: A doctor run at least every 10 minutes.",
+   "attr_method": "T",
+   "attr_phase": "C, D",
+   "attr_status": "open",
+   "id": "Verification::VT_013"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_014",
+   "short": "VT-014",
+   "type": "",
+   "doc": "Time 100 inferences on the ESP32-S3 and check model size. Pass: Each inference 2 s or less; model 500 KB or less.",
+   "attr_method": "T",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_014"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_015",
+   "short": "VT-015",
+   "type": "",
+   "doc": "Evaluate the fusion model on the held-out test set (simulated and bench data). Pass: Recall 90 % or more, false alarms 5 % or less for T1 to T4.",
+   "attr_method": "T",
+   "attr_phase": "C, D",
+   "attr_status": "open",
+   "id": "Verification::VT_015"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_016",
+   "short": "VT-016",
+   "type": "",
+   "doc": "Inject slow faults in simulation and on the bench; measure warning time. Pass: Warning 5 min or more before threshold (bench), one orbit or more (simulation).",
+   "attr_method": "T",
+   "attr_phase": "C, D",
+   "attr_status": "open",
+   "id": "Verification::VT_016"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_017",
+   "short": "VT-017",
+   "type": "",
+   "doc": "Decode health reports from the link. Pass: Every report 64 bytes with all required fields and valid CRC.",
+   "attr_method": "T",
+   "attr_phase": "C",
+   "attr_status": "open",
+   "id": "Verification::VT_017"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_018",
+   "short": "VT-018",
+   "type": "",
+   "doc": "Upload a good model and a corrupted model. Pass: Good model is used; corrupted model is rejected and the old one kept.",
+   "attr_method": "T",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_018"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_019",
+   "short": "VT-019",
+   "type": "",
+   "doc": "Disconnect each camera during a doctor run. Pass: Doctor continues in telemetry-only mode and reports it.",
+   "attr_method": "T",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_019"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_020",
+   "short": "VT-020",
+   "type": "",
+   "doc": "Train a telemetry-only model on the same data split. Pass: Both models evaluated on identical test data.",
+   "attr_method": "A",
+   "attr_phase": "C",
+   "attr_status": "open",
+   "id": "Verification::VT_020"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_030",
+   "short": "VT-030",
+   "type": "",
+   "doc": "Feed predicted time-to-failure values around the threshold. Pass: Handover starts only below the threshold.",
+   "attr_method": "T",
+   "attr_phase": "C, D",
+   "attr_status": "open",
+   "id": "Verification::VT_030"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_031",
+   "short": "VT-031",
+   "type": "",
+   "doc": "Run a handover with stored messages and users. Pass: All messages and users arrive at Sat B; every block acknowledged.",
+   "attr_method": "T",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_031"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_032",
+   "short": "VT-032",
+   "type": "",
+   "doc": "After handover, measure time until user nodes use Sat B. Pass: Users switch within 60 s on the bench.",
+   "attr_method": "T",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_032"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_033",
+   "short": "VT-033",
+   "type": "",
+   "doc": "Interrupt the last acknowledgement. Pass: Sat A stays in handover mode until Sat B confirms.",
+   "attr_method": "T",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_033"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_034",
+   "short": "VT-034",
+   "type": "",
+   "doc": "Break the link in the middle of a handover, then restore it. Pass: Transfer resumes; no message lost or duplicated.",
+   "attr_method": "T",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_034"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_035",
+   "short": "VT-035",
+   "type": "",
+   "doc": "Run the same scenario with reactive handover. Pass: Baseline results recorded for comparison.",
+   "attr_method": "T",
+   "attr_phase": "C, D",
+   "attr_status": "open",
+   "id": "Verification::VT_035"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_036",
+   "short": "VT-036",
+   "type": "",
+   "doc": "Run handover over direct LoRa on the bench; compare direct and ground-relay paths in simulation. Pass: Bench transfer works; simulation gives delay and loss for both paths.",
+   "attr_method": "T, A",
+   "attr_phase": "C, D",
+   "attr_status": "open",
+   "id": "Verification::VT_036"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_037",
+   "short": "VT-037",
+   "type": "",
+   "doc": "After takeover, run the full message service on Sat B including commands and a reset. Pass: Sat B stores, delivers, acknowledges, accepts commands and keeps messages over a reset.",
+   "attr_method": "T",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_037"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_040",
+   "short": "VT-040",
+   "type": "",
+   "doc": "Drive every transition of the mode state machine. Pass: All 14 transitions behave as specified.",
+   "attr_method": "R, T",
+   "attr_phase": "C",
+   "attr_status": "open",
+   "id": "Verification::VT_040"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_041",
+   "short": "VT-041",
+   "type": "",
+   "doc": "Stop the OBC heartbeat (hang the software). Pass: EPS controller resets the OBC within 5 s.",
+   "attr_method": "T",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_041"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_042",
+   "short": "VT-042",
+   "type": "",
+   "doc": "Exchange CAN messages OBC-EPS and UART frames OBC-payload. Pass: All message types received without errors for 1 hour.",
+   "attr_method": "I, T",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_042"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_043",
+   "short": "VT-043",
+   "type": "",
+   "doc": "Compare telemetry time stamps with GNSS time. Pass: All records time-stamped; GNSS time used when locked.",
+   "attr_method": "T",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_043"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_044",
+   "short": "VT-044",
+   "type": "",
+   "doc": "Send commands with wrong CRC and repeated sequence numbers. Pass: Invalid commands rejected and logged.",
+   "attr_method": "T",
+   "attr_phase": "C",
+   "attr_status": "open",
+   "id": "Verification::VT_044"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_045",
+   "short": "VT-045",
+   "type": "",
+   "doc": "Create an over-current on a line with an electronic load. Pass: Line switched off and back on within 100 ms.",
+   "attr_method": "T",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_045"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_050",
+   "short": "VT-050",
+   "type": "",
+   "doc": "Power budget analysis with measured loads. Pass: Generation exceeds load by 20 % or more (orbit design case).",
+   "attr_method": "A",
+   "attr_phase": "B, D",
+   "attr_status": "open",
+   "id": "Verification::VT_050"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_051",
+   "short": "VT-051",
+   "type": "",
+   "doc": "Eclipse energy analysis with measured loads. Pass: Depth of discharge per eclipse below 20 %.",
+   "attr_method": "A",
+   "attr_phase": "B, D",
+   "attr_status": "open",
+   "id": "Verification::VT_051"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_052",
+   "short": "VT-052",
+   "type": "",
+   "doc": "Inspect the protection circuit; test with a bench supply instead of the battery. Pass: Over-voltage, under-voltage and over-current protection act.",
+   "attr_method": "I, T",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_052"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_053",
+   "short": "VT-053",
+   "type": "",
+   "doc": "Log battery voltage, current and temperature. Pass: All three measured and logged.",
+   "attr_method": "T",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_053"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_054",
+   "short": "VT-054",
+   "type": "",
+   "doc": "Switch each line from the EPS controller. Pass: Payload, radio, GNSS and thermal camera lines switch on and off.",
+   "attr_method": "T",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_054"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_060",
+   "short": "VT-060",
+   "type": "",
+   "doc": "Measure the assembled engineering model. Pass: Fits 100 x 100 x 340.5 mm.",
+   "attr_method": "I",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_060"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_061",
+   "short": "VT-061",
+   "type": "",
+   "doc": "Weigh the assembled engineering model. Pass: Below 6.0 kg including margins.",
+   "attr_method": "A, I",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_061"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_062",
+   "short": "VT-062",
+   "type": "",
+   "doc": "Inspect camera images of the watched bay. Pass: Battery, power board, radio and connectors all visible.",
+   "attr_method": "I",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_062"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_063",
+   "short": "VT-063",
+   "type": "",
+   "doc": "Measure the watched bay and camera distance. Pass: Bay 90 x 55 mm or less, cameras 85 to 90 mm away.",
+   "attr_method": "I",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_063"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_070",
+   "short": "VT-070",
+   "type": "",
+   "doc": "Send and receive frames at SF7 to SF12 with the ground station. Pass: All spreading factors work.",
+   "attr_method": "T",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_070"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_071",
+   "short": "VT-071",
+   "type": "",
+   "doc": "Check mission control logs after a test session. Pass: Every frame logged with a time stamp.",
+   "attr_method": "T",
+   "attr_phase": "D",
+   "attr_status": "open",
+   "id": "Verification::VT_071"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_072",
+   "short": "VT-072",
+   "type": "",
+   "doc": "Exchange messages between two user nodes through the satellite. Pass: Both nodes send and receive.",
+   "attr_method": "T",
+   "attr_phase": "E",
+   "attr_status": "open",
+   "id": "Verification::VT_072"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_073",
+   "short": "VT-073",
+   "type": "",
+   "doc": "Link budget analysis for the orbit design case. Pass: Downlink closes with a 12 dBi tracking antenna.",
+   "attr_method": "A",
+   "attr_phase": "A",
+   "attr_status": "passed (analysis done)",
+   "id": "Verification::VT_073"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_080",
+   "short": "VT-080",
+   "type": "",
+   "doc": "Run the orbit and contact window simulation. Pass: Passes, durations and eclipses produced.",
+   "attr_method": "A",
+   "attr_phase": "A",
+   "attr_status": "passed (analysis done)",
+   "id": "Verification::VT_080"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_081",
+   "short": "VT-081",
+   "type": "",
+   "doc": "Run the constellation and NTN simulation. Pass: Coverage, delay and handover events produced.",
+   "attr_method": "A",
+   "attr_phase": "C",
+   "attr_status": "open",
+   "id": "Verification::VT_081"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_082",
+   "short": "VT-082",
+   "type": "",
+   "doc": "Run flight software against the digital twin. Pass: All modes exercised in SIL.",
+   "attr_method": "T",
+   "attr_phase": "C",
+   "attr_status": "open",
+   "id": "Verification::VT_082"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_090",
+   "short": "VT-090",
+   "type": "",
+   "doc": "Generate the verification matrix and the knowledge graph. Pass: Every requirement linked to a verification activity.",
+   "attr_method": "R",
+   "attr_phase": "B",
+   "attr_status": "open",
+   "id": "Verification::VT_090"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_091",
+   "short": "VT-091",
+   "type": "",
+   "doc": "Inspect the CI configuration and run history. Pass: Tests run on every push.",
+   "attr_method": "I",
+   "attr_phase": "C",
+   "attr_status": "open",
+   "id": "Verification::VT_091"
+  },
+  {
+   "label": "Verification",
+   "name": "VT_092",
+   "short": "VT-092",
+   "type": "",
+   "doc": "Run the bill-of-materials cost check. Pass: Every part priced; total at or below 750 EUR.",
+   "attr_method": "R",
+   "attr_phase": "B",
+   "attr_status": "open",
+   "id": "Verification::VT_092"
   }
  ],
  "edges": [
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::MR_01",
+   "source": "SatRequirements",
+   "target": "SatRequirements::MissionRequirement",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::MR_02",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SystemRequirement",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::MR_03",
+   "source": "SatRequirements",
+   "target": "SatRequirements::MR_01",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::MR_04",
+   "source": "SatRequirements",
+   "target": "SatRequirements::MR_02",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::MR_05",
+   "source": "SatRequirements",
+   "target": "SatRequirements::MR_03",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::MR_06",
+   "source": "SatRequirements",
+   "target": "SatRequirements::MR_04",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::MR_07",
+   "source": "SatRequirements",
+   "target": "SatRequirements::MR_05",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::MR_08",
+   "source": "SatRequirements",
+   "target": "SatRequirements::MR_06",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::MR_09",
+   "source": "SatRequirements",
+   "target": "SatRequirements::MR_07",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::MR_10",
+   "source": "SatRequirements",
+   "target": "SatRequirements::MR_08",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::MR_11",
+   "source": "SatRequirements",
+   "target": "SatRequirements::MR_09",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::MR_12",
+   "source": "SatRequirements",
+   "target": "SatRequirements::MR_10",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_001",
+   "source": "SatRequirements",
+   "target": "SatRequirements::MR_11",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_002",
+   "source": "SatRequirements",
+   "target": "SatRequirements::MR_12",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_003",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_001",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_004",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_002",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_005",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_003",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_006",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_004",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_007",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_005",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_010",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_006",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_011",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_007",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_012",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_010",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_013",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_011",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_014",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_012",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_015",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_013",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_016",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_014",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_017",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_015",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_018",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_016",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_019",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_017",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_020",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_018",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_030",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_019",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_031",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_020",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_032",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_030",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_033",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_031",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_034",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_032",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_035",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_033",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_036",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_034",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_037",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_035",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_040",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_036",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_041",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_037",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_042",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_040",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_043",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_041",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_044",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_042",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_045",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_043",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_050",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_044",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_051",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_045",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_052",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_050",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_053",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_051",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_054",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_052",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_060",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_053",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_061",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_054",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_062",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_060",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_063",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_061",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_070",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_062",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_071",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_063",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_072",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_070",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_073",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_071",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_080",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_072",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_081",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_073",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_082",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_080",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_090",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_081",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_091",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_082",
    "key": "CONTAINS"
   },
   {
    "label": "CONTAINS",
-   "source": "Requirements",
-   "target": "Requirements::SYS_092",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_090",
    "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_091",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "SatRequirements",
+   "target": "SatRequirements::SYS_092",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::MR_01",
+   "target": "SatRequirements::MissionRequirement",
+   "key": "TYPED_BY"
+  },
+  {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::MR_02",
+   "target": "SatRequirements::MissionRequirement",
+   "key": "TYPED_BY"
+  },
+  {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::MR_03",
+   "target": "SatRequirements::MissionRequirement",
+   "key": "TYPED_BY"
+  },
+  {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::MR_04",
+   "target": "SatRequirements::MissionRequirement",
+   "key": "TYPED_BY"
+  },
+  {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::MR_05",
+   "target": "SatRequirements::MissionRequirement",
+   "key": "TYPED_BY"
+  },
+  {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::MR_06",
+   "target": "SatRequirements::MissionRequirement",
+   "key": "TYPED_BY"
+  },
+  {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::MR_07",
+   "target": "SatRequirements::MissionRequirement",
+   "key": "TYPED_BY"
+  },
+  {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::MR_08",
+   "target": "SatRequirements::MissionRequirement",
+   "key": "TYPED_BY"
+  },
+  {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::MR_09",
+   "target": "SatRequirements::MissionRequirement",
+   "key": "TYPED_BY"
+  },
+  {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::MR_10",
+   "target": "SatRequirements::MissionRequirement",
+   "key": "TYPED_BY"
+  },
+  {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::MR_11",
+   "target": "SatRequirements::MissionRequirement",
+   "key": "TYPED_BY"
+  },
+  {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::MR_12",
+   "target": "SatRequirements::MissionRequirement",
+   "key": "TYPED_BY"
   },
   {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_001",
-   "target": "Requirements::MR_01",
+   "source": "SatRequirements::SYS_001",
+   "target": "SatRequirements::MR_01",
    "key": "DERIVES_FROM:derives_SYS_001_MR_01"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_001",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_002",
-   "target": "Requirements::MR_01",
+   "source": "SatRequirements::SYS_002",
+   "target": "SatRequirements::MR_01",
    "key": "DERIVES_FROM:derives_SYS_002_MR_01"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_002",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_003",
-   "target": "Requirements::MR_02",
+   "source": "SatRequirements::SYS_003",
+   "target": "SatRequirements::MR_02",
    "key": "DERIVES_FROM:derives_SYS_003_MR_02"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_003",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_004",
-   "target": "Requirements::MR_01",
+   "source": "SatRequirements::SYS_004",
+   "target": "SatRequirements::MR_01",
    "key": "DERIVES_FROM:derives_SYS_004_MR_01"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_004",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_005",
-   "target": "Requirements::MR_01",
+   "source": "SatRequirements::SYS_005",
+   "target": "SatRequirements::MR_01",
    "key": "DERIVES_FROM:derives_SYS_005_MR_01"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_005",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_006",
-   "target": "Requirements::MR_01",
+   "source": "SatRequirements::SYS_006",
+   "target": "SatRequirements::MR_01",
    "key": "DERIVES_FROM:derives_SYS_006_MR_01"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_006",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_007",
-   "target": "Requirements::MR_02",
+   "source": "SatRequirements::SYS_007",
+   "target": "SatRequirements::MR_02",
    "key": "DERIVES_FROM:derives_SYS_007_MR_02"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_007",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_010",
-   "target": "Requirements::MR_04",
+   "source": "SatRequirements::SYS_010",
+   "target": "SatRequirements::MR_04",
    "key": "DERIVES_FROM:derives_SYS_010_MR_04"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_010",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_011",
-   "target": "Requirements::MR_04",
+   "source": "SatRequirements::SYS_011",
+   "target": "SatRequirements::MR_04",
    "key": "DERIVES_FROM:derives_SYS_011_MR_04"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_011",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_012",
-   "target": "Requirements::MR_04",
+   "source": "SatRequirements::SYS_012",
+   "target": "SatRequirements::MR_04",
    "key": "DERIVES_FROM:derives_SYS_012_MR_04"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_012",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_013",
-   "target": "Requirements::MR_04",
+   "source": "SatRequirements::SYS_013",
+   "target": "SatRequirements::MR_04",
    "key": "DERIVES_FROM:derives_SYS_013_MR_04"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_013",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_014",
-   "target": "Requirements::MR_04",
+   "source": "SatRequirements::SYS_014",
+   "target": "SatRequirements::MR_04",
    "key": "DERIVES_FROM:derives_SYS_014_MR_04"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_014",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_015",
-   "target": "Requirements::MR_04",
+   "source": "SatRequirements::SYS_015",
+   "target": "SatRequirements::MR_04",
    "key": "DERIVES_FROM:derives_SYS_015_MR_04"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_015",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_016",
-   "target": "Requirements::MR_04",
+   "source": "SatRequirements::SYS_016",
+   "target": "SatRequirements::MR_04",
    "key": "DERIVES_FROM:derives_SYS_016_MR_04"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_016",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_017",
-   "target": "Requirements::MR_05",
+   "source": "SatRequirements::SYS_017",
+   "target": "SatRequirements::MR_05",
    "key": "DERIVES_FROM:derives_SYS_017_MR_05"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_017",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_018",
-   "target": "Requirements::MR_04",
+   "source": "SatRequirements::SYS_018",
+   "target": "SatRequirements::MR_04",
    "key": "DERIVES_FROM:derives_SYS_018_MR_04"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_018",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_019",
-   "target": "Requirements::MR_04",
+   "source": "SatRequirements::SYS_019",
+   "target": "SatRequirements::MR_04",
    "key": "DERIVES_FROM:derives_SYS_019_MR_04"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_019",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_020",
-   "target": "Requirements::MR_07",
+   "source": "SatRequirements::SYS_020",
+   "target": "SatRequirements::MR_07",
    "key": "DERIVES_FROM:derives_SYS_020_MR_07"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_020",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_030",
-   "target": "Requirements::MR_06",
+   "source": "SatRequirements::SYS_030",
+   "target": "SatRequirements::MR_06",
    "key": "DERIVES_FROM:derives_SYS_030_MR_06"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_030",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_031",
-   "target": "Requirements::MR_06",
+   "source": "SatRequirements::SYS_031",
+   "target": "SatRequirements::MR_06",
    "key": "DERIVES_FROM:derives_SYS_031_MR_06"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_031",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_032",
-   "target": "Requirements::MR_06",
+   "source": "SatRequirements::SYS_032",
+   "target": "SatRequirements::MR_06",
    "key": "DERIVES_FROM:derives_SYS_032_MR_06"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_032",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_033",
-   "target": "Requirements::MR_06",
+   "source": "SatRequirements::SYS_033",
+   "target": "SatRequirements::MR_06",
    "key": "DERIVES_FROM:derives_SYS_033_MR_06"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_033",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_034",
-   "target": "Requirements::MR_06",
+   "source": "SatRequirements::SYS_034",
+   "target": "SatRequirements::MR_06",
    "key": "DERIVES_FROM:derives_SYS_034_MR_06"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_034",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_035",
-   "target": "Requirements::MR_07",
+   "source": "SatRequirements::SYS_035",
+   "target": "SatRequirements::MR_07",
    "key": "DERIVES_FROM:derives_SYS_035_MR_07"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_035",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_036",
-   "target": "Requirements::MR_06",
+   "source": "SatRequirements::SYS_036",
+   "target": "SatRequirements::MR_06",
    "key": "DERIVES_FROM:derives_SYS_036_MR_06"
   },
   {
-   "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_037",
-   "target": "Requirements::MR_06",
-   "key": "DERIVES_FROM:derives_SYS_037_MR_06"
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_036",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
   },
   {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_040",
-   "target": "Requirements::MR_04",
+   "source": "SatRequirements::SYS_037",
+   "target": "SatRequirements::MR_06",
+   "key": "DERIVES_FROM:derives_SYS_037_MR_06"
+  },
+  {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_037",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
+   "label": "DERIVES_FROM",
+   "source": "SatRequirements::SYS_040",
+   "target": "SatRequirements::MR_04",
    "key": "DERIVES_FROM:derives_SYS_040_MR_04"
   },
   {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_040",
-   "target": "Requirements::MR_06",
+   "source": "SatRequirements::SYS_040",
+   "target": "SatRequirements::MR_06",
    "key": "DERIVES_FROM:derives_SYS_040_MR_06"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_040",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_041",
-   "target": "Requirements::MR_02",
+   "source": "SatRequirements::SYS_041",
+   "target": "SatRequirements::MR_02",
    "key": "DERIVES_FROM:derives_SYS_041_MR_02"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_041",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_042",
-   "target": "Requirements::MR_04",
+   "source": "SatRequirements::SYS_042",
+   "target": "SatRequirements::MR_04",
    "key": "DERIVES_FROM:derives_SYS_042_MR_04"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_042",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_043",
-   "target": "Requirements::MR_04",
+   "source": "SatRequirements::SYS_043",
+   "target": "SatRequirements::MR_04",
    "key": "DERIVES_FROM:derives_SYS_043_MR_04"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_043",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_044",
-   "target": "Requirements::MR_02",
+   "source": "SatRequirements::SYS_044",
+   "target": "SatRequirements::MR_02",
    "key": "DERIVES_FROM:derives_SYS_044_MR_02"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_044",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_045",
-   "target": "Requirements::MR_12",
+   "source": "SatRequirements::SYS_045",
+   "target": "SatRequirements::MR_12",
    "key": "DERIVES_FROM:derives_SYS_045_MR_12"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_045",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_050",
-   "target": "Requirements::MR_01",
+   "source": "SatRequirements::SYS_050",
+   "target": "SatRequirements::MR_01",
    "key": "DERIVES_FROM:derives_SYS_050_MR_01"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_050",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_051",
-   "target": "Requirements::MR_01",
+   "source": "SatRequirements::SYS_051",
+   "target": "SatRequirements::MR_01",
    "key": "DERIVES_FROM:derives_SYS_051_MR_01"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_051",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_052",
-   "target": "Requirements::MR_12",
+   "source": "SatRequirements::SYS_052",
+   "target": "SatRequirements::MR_12",
    "key": "DERIVES_FROM:derives_SYS_052_MR_12"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_052",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_053",
-   "target": "Requirements::MR_04",
+   "source": "SatRequirements::SYS_053",
+   "target": "SatRequirements::MR_04",
    "key": "DERIVES_FROM:derives_SYS_053_MR_04"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_053",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_054",
-   "target": "Requirements::MR_12",
+   "source": "SatRequirements::SYS_054",
+   "target": "SatRequirements::MR_12",
    "key": "DERIVES_FROM:derives_SYS_054_MR_12"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_054",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_060",
-   "target": "Requirements::MR_08",
+   "source": "SatRequirements::SYS_060",
+   "target": "SatRequirements::MR_08",
    "key": "DERIVES_FROM:derives_SYS_060_MR_08"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_060",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_061",
-   "target": "Requirements::MR_08",
+   "source": "SatRequirements::SYS_061",
+   "target": "SatRequirements::MR_08",
    "key": "DERIVES_FROM:derives_SYS_061_MR_08"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_061",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_062",
-   "target": "Requirements::MR_04",
+   "source": "SatRequirements::SYS_062",
+   "target": "SatRequirements::MR_04",
    "key": "DERIVES_FROM:derives_SYS_062_MR_04"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_062",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_063",
-   "target": "Requirements::MR_04",
+   "source": "SatRequirements::SYS_063",
+   "target": "SatRequirements::MR_04",
    "key": "DERIVES_FROM:derives_SYS_063_MR_04"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_063",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_070",
-   "target": "Requirements::MR_01",
+   "source": "SatRequirements::SYS_070",
+   "target": "SatRequirements::MR_01",
    "key": "DERIVES_FROM:derives_SYS_070_MR_01"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_070",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_071",
-   "target": "Requirements::MR_02",
+   "source": "SatRequirements::SYS_071",
+   "target": "SatRequirements::MR_02",
    "key": "DERIVES_FROM:derives_SYS_071_MR_02"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_071",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_072",
-   "target": "Requirements::MR_01",
+   "source": "SatRequirements::SYS_072",
+   "target": "SatRequirements::MR_01",
    "key": "DERIVES_FROM:derives_SYS_072_MR_01"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_072",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_073",
-   "target": "Requirements::MR_01",
+   "source": "SatRequirements::SYS_073",
+   "target": "SatRequirements::MR_01",
    "key": "DERIVES_FROM:derives_SYS_073_MR_01"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_073",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_080",
-   "target": "Requirements::MR_09",
+   "source": "SatRequirements::SYS_080",
+   "target": "SatRequirements::MR_09",
    "key": "DERIVES_FROM:derives_SYS_080_MR_09"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_080",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_081",
-   "target": "Requirements::MR_03",
+   "source": "SatRequirements::SYS_081",
+   "target": "SatRequirements::MR_03",
    "key": "DERIVES_FROM:derives_SYS_081_MR_03"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_081",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_082",
-   "target": "Requirements::MR_07",
+   "source": "SatRequirements::SYS_082",
+   "target": "SatRequirements::MR_07",
    "key": "DERIVES_FROM:derives_SYS_082_MR_07"
   },
   {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_082",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_090",
-   "target": "Requirements::MR_11",
+   "source": "SatRequirements::SYS_090",
+   "target": "SatRequirements::MR_11",
    "key": "DERIVES_FROM:derives_SYS_090_MR_11"
   },
   {
-   "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_091",
-   "target": "Requirements::MR_11",
-   "key": "DERIVES_FROM:derives_SYS_091_MR_11"
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_090",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
   },
   {
    "label": "DERIVES_FROM",
-   "source": "Requirements::SYS_092",
-   "target": "Requirements::MR_10",
+   "source": "SatRequirements::SYS_091",
+   "target": "SatRequirements::MR_11",
+   "key": "DERIVES_FROM:derives_SYS_091_MR_11"
+  },
+  {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_091",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
+  },
+  {
+   "label": "DERIVES_FROM",
+   "source": "SatRequirements::SYS_092",
+   "target": "SatRequirements::MR_10",
    "key": "DERIVES_FROM:derives_SYS_092_MR_10"
+  },
+  {
+   "label": "TYPED_BY",
+   "source": "SatRequirements::SYS_092",
+   "target": "SatRequirements::SystemRequirement",
+   "key": "TYPED_BY"
   },
   {
    "label": "CONTAINS",
@@ -4478,25 +5453,25 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.structure",
-   "target": "Requirements::SYS_060",
+   "target": "SatRequirements::SYS_060",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.structure",
-   "target": "Requirements::SYS_061",
+   "target": "SatRequirements::SYS_061",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.structure",
-   "target": "Requirements::SYS_062",
+   "target": "SatRequirements::SYS_062",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.structure",
-   "target": "Requirements::SYS_063",
+   "target": "SatRequirements::SYS_063",
    "key": "SATISFIES:"
   },
   {
@@ -4520,7 +5495,7 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.solarArray",
-   "target": "Requirements::SYS_050",
+   "target": "SatRequirements::SYS_050",
    "key": "SATISFIES:"
   },
   {
@@ -4557,7 +5532,7 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.battery",
-   "target": "Requirements::SYS_051",
+   "target": "SatRequirements::SYS_051",
    "key": "SATISFIES:"
   },
   {
@@ -4606,7 +5581,7 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.powerBoard",
-   "target": "Requirements::SYS_052",
+   "target": "SatRequirements::SYS_052",
    "key": "SATISFIES:"
   },
   {
@@ -4798,13 +5773,13 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.loadSwitches",
-   "target": "Requirements::SYS_045",
+   "target": "SatRequirements::SYS_045",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.loadSwitches",
-   "target": "Requirements::SYS_054",
+   "target": "SatRequirements::SYS_054",
    "key": "SATISFIES:"
   },
   {
@@ -4983,19 +5958,19 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.epsCtrl",
-   "target": "Requirements::SYS_041",
+   "target": "SatRequirements::SYS_041",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.epsCtrl",
-   "target": "Requirements::SYS_045",
+   "target": "SatRequirements::SYS_045",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.epsCtrl",
-   "target": "Requirements::SYS_054",
+   "target": "SatRequirements::SYS_054",
    "key": "SATISFIES:"
   },
   {
@@ -5220,49 +6195,49 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.obc",
-   "target": "Requirements::SYS_003",
+   "target": "SatRequirements::SYS_003",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.obc",
-   "target": "Requirements::SYS_004",
+   "target": "SatRequirements::SYS_004",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.obc",
-   "target": "Requirements::SYS_030",
+   "target": "SatRequirements::SYS_030",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.obc",
-   "target": "Requirements::SYS_031",
+   "target": "SatRequirements::SYS_031",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.obc",
-   "target": "Requirements::SYS_033",
+   "target": "SatRequirements::SYS_033",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.obc",
-   "target": "Requirements::SYS_034",
+   "target": "SatRequirements::SYS_034",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.obc",
-   "target": "Requirements::SYS_040",
+   "target": "SatRequirements::SYS_040",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.obc",
-   "target": "Requirements::SYS_044",
+   "target": "SatRequirements::SYS_044",
    "key": "SATISFIES:"
   },
   {
@@ -5409,7 +6384,7 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.canIfObc",
-   "target": "Requirements::SYS_042",
+   "target": "SatRequirements::SYS_042",
    "key": "SATISFIES:"
   },
   {
@@ -5471,7 +6446,7 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.canIfEps",
-   "target": "Requirements::SYS_042",
+   "target": "SatRequirements::SYS_042",
    "key": "SATISFIES:"
   },
   {
@@ -5533,19 +6508,19 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.radio",
-   "target": "Requirements::SYS_001",
+   "target": "SatRequirements::SYS_001",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.radio",
-   "target": "Requirements::SYS_006",
+   "target": "SatRequirements::SYS_006",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.radio",
-   "target": "Requirements::SYS_036",
+   "target": "SatRequirements::SYS_036",
    "key": "SATISFIES:"
   },
   {
@@ -5668,13 +6643,13 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.storage",
-   "target": "Requirements::SYS_002",
+   "target": "SatRequirements::SYS_002",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.storage",
-   "target": "Requirements::SYS_007",
+   "target": "SatRequirements::SYS_007",
    "key": "SATISFIES:"
   },
   {
@@ -5710,7 +6685,7 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.gnss",
-   "target": "Requirements::SYS_043",
+   "target": "SatRequirements::SYS_043",
    "key": "SATISFIES:"
   },
   {
@@ -5808,43 +6783,43 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.payload",
-   "target": "Requirements::SYS_013",
+   "target": "SatRequirements::SYS_013",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.payload",
-   "target": "Requirements::SYS_014",
+   "target": "SatRequirements::SYS_014",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.payload",
-   "target": "Requirements::SYS_015",
+   "target": "SatRequirements::SYS_015",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.payload",
-   "target": "Requirements::SYS_016",
+   "target": "SatRequirements::SYS_016",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.payload",
-   "target": "Requirements::SYS_017",
+   "target": "SatRequirements::SYS_017",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.payload",
-   "target": "Requirements::SYS_018",
+   "target": "SatRequirements::SYS_018",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.payload",
-   "target": "Requirements::SYS_019",
+   "target": "SatRequirements::SYS_019",
    "key": "SATISFIES:"
   },
   {
@@ -5894,7 +6869,7 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.payload.visCam",
-   "target": "Requirements::SYS_011",
+   "target": "SatRequirements::SYS_011",
    "key": "SATISFIES:"
   },
   {
@@ -5948,7 +6923,7 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.thermalCam",
-   "target": "Requirements::SYS_010",
+   "target": "SatRequirements::SYS_010",
    "key": "SATISFIES:"
   },
   {
@@ -6026,13 +7001,13 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.ina1",
-   "target": "Requirements::SYS_012",
+   "target": "SatRequirements::SYS_012",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.ina1",
-   "target": "Requirements::SYS_053",
+   "target": "SatRequirements::SYS_053",
    "key": "SATISFIES:"
   },
   {
@@ -6092,7 +7067,7 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.ina2",
-   "target": "Requirements::SYS_012",
+   "target": "SatRequirements::SYS_012",
    "key": "SATISFIES:"
   },
   {
@@ -6146,13 +7121,13 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.tBatt",
-   "target": "Requirements::SYS_012",
+   "target": "SatRequirements::SYS_012",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.tBatt",
-   "target": "Requirements::SYS_053",
+   "target": "SatRequirements::SYS_053",
    "key": "SATISFIES:"
   },
   {
@@ -6182,7 +7157,7 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.tPower",
-   "target": "Requirements::SYS_012",
+   "target": "SatRequirements::SYS_012",
    "key": "SATISFIES:"
   },
   {
@@ -6212,7 +7187,7 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satA.tRadio",
-   "target": "Requirements::SYS_012",
+   "target": "SatRequirements::SYS_012",
    "key": "SATISFIES:"
   },
   {
@@ -6446,25 +7421,25 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satB.obc",
-   "target": "Requirements::SYS_031",
+   "target": "SatRequirements::SYS_031",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satB.obc",
-   "target": "Requirements::SYS_032",
+   "target": "SatRequirements::SYS_032",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satB.obc",
-   "target": "Requirements::SYS_034",
+   "target": "SatRequirements::SYS_034",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satB.obc",
-   "target": "Requirements::SYS_037",
+   "target": "SatRequirements::SYS_037",
    "key": "SATISFIES:"
   },
   {
@@ -6533,7 +7508,7 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::satB.radio",
-   "target": "Requirements::SYS_036",
+   "target": "SatRequirements::SYS_036",
    "key": "SATISFIES:"
   },
   {
@@ -6785,7 +7760,7 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::ground.gsRadio",
-   "target": "Requirements::SYS_070",
+   "target": "SatRequirements::SYS_070",
    "key": "SATISFIES:"
   },
   {
@@ -6822,7 +7797,7 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::ground.gsAntenna",
-   "target": "Requirements::SYS_073",
+   "target": "SatRequirements::SYS_073",
    "key": "SATISFIES:"
   },
   {
@@ -6878,7 +7853,7 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::ground.missionControl",
-   "target": "Requirements::SYS_071",
+   "target": "SatRequirements::SYS_071",
    "key": "SATISFIES:"
   },
   {
@@ -6914,13 +7889,13 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::ground.userNode1",
-   "target": "Requirements::SYS_005",
+   "target": "SatRequirements::SYS_005",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::ground.userNode1",
-   "target": "Requirements::SYS_072",
+   "target": "SatRequirements::SYS_072",
    "key": "SATISFIES:"
   },
   {
@@ -6944,13 +7919,13 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::ground.userNode2",
-   "target": "Requirements::SYS_005",
+   "target": "SatRequirements::SYS_005",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::ground.userNode2",
-   "target": "Requirements::SYS_072",
+   "target": "SatRequirements::SYS_072",
    "key": "SATISFIES:"
   },
   {
@@ -6968,37 +7943,37 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::ground.simEnv",
-   "target": "Requirements::SYS_020",
+   "target": "SatRequirements::SYS_020",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::ground.simEnv",
-   "target": "Requirements::SYS_035",
+   "target": "SatRequirements::SYS_035",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::ground.simEnv",
-   "target": "Requirements::SYS_036",
+   "target": "SatRequirements::SYS_036",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::ground.simEnv",
-   "target": "Requirements::SYS_080",
+   "target": "SatRequirements::SYS_080",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::ground.simEnv",
-   "target": "Requirements::SYS_081",
+   "target": "SatRequirements::SYS_081",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::ground.simEnv",
-   "target": "Requirements::SYS_082",
+   "target": "SatRequirements::SYS_082",
    "key": "SATISFIES:"
   },
   {
@@ -7010,19 +7985,19 @@
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::ground.devEnv",
-   "target": "Requirements::SYS_090",
+   "target": "SatRequirements::SYS_090",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::ground.devEnv",
-   "target": "Requirements::SYS_091",
+   "target": "SatRequirements::SYS_091",
    "key": "SATISFIES:"
   },
   {
    "label": "SATISFIES",
    "source": "SelfHealingSat::Architecture::ground.devEnv",
-   "target": "Requirements::SYS_092",
+   "target": "SatRequirements::SYS_092",
    "key": "SATISFIES:"
   },
   {
@@ -7306,6 +8281,618 @@
    "source": "SelfHealingSat::Reliability::FM_14",
    "target": "SelfHealingSat::Definitions::FailureMode",
    "key": "TYPED_BY"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_001",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_002",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_003",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_004",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_005",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_006",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_007",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_010",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_011",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_012",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_013",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_014",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_015",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_016",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_017",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_018",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_019",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_020",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_030",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_031",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_032",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_033",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_034",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_035",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_036",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_037",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_040",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_041",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_042",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_043",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_044",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_045",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_050",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_051",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_052",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_053",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_054",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_060",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_061",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_062",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_063",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_070",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_071",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_072",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_073",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_080",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_081",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_082",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_090",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_091",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "CONTAINS",
+   "source": "Verification",
+   "target": "Verification::VT_092",
+   "key": "CONTAINS"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_001",
+   "target": "SatRequirements::SYS_001",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_002",
+   "target": "SatRequirements::SYS_002",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_003",
+   "target": "SatRequirements::SYS_003",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_004",
+   "target": "SatRequirements::SYS_004",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_005",
+   "target": "SatRequirements::SYS_005",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_006",
+   "target": "SatRequirements::SYS_006",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_007",
+   "target": "SatRequirements::SYS_007",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_010",
+   "target": "SatRequirements::SYS_010",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_011",
+   "target": "SatRequirements::SYS_011",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_012",
+   "target": "SatRequirements::SYS_012",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_013",
+   "target": "SatRequirements::SYS_013",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_014",
+   "target": "SatRequirements::SYS_014",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_015",
+   "target": "SatRequirements::SYS_015",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_016",
+   "target": "SatRequirements::SYS_016",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_017",
+   "target": "SatRequirements::SYS_017",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_018",
+   "target": "SatRequirements::SYS_018",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_019",
+   "target": "SatRequirements::SYS_019",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_020",
+   "target": "SatRequirements::SYS_020",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_030",
+   "target": "SatRequirements::SYS_030",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_031",
+   "target": "SatRequirements::SYS_031",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_032",
+   "target": "SatRequirements::SYS_032",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_033",
+   "target": "SatRequirements::SYS_033",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_034",
+   "target": "SatRequirements::SYS_034",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_035",
+   "target": "SatRequirements::SYS_035",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_036",
+   "target": "SatRequirements::SYS_036",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_037",
+   "target": "SatRequirements::SYS_037",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_040",
+   "target": "SatRequirements::SYS_040",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_041",
+   "target": "SatRequirements::SYS_041",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_042",
+   "target": "SatRequirements::SYS_042",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_043",
+   "target": "SatRequirements::SYS_043",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_044",
+   "target": "SatRequirements::SYS_044",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_045",
+   "target": "SatRequirements::SYS_045",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_050",
+   "target": "SatRequirements::SYS_050",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_051",
+   "target": "SatRequirements::SYS_051",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_052",
+   "target": "SatRequirements::SYS_052",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_053",
+   "target": "SatRequirements::SYS_053",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_054",
+   "target": "SatRequirements::SYS_054",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_060",
+   "target": "SatRequirements::SYS_060",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_061",
+   "target": "SatRequirements::SYS_061",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_062",
+   "target": "SatRequirements::SYS_062",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_063",
+   "target": "SatRequirements::SYS_063",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_070",
+   "target": "SatRequirements::SYS_070",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_071",
+   "target": "SatRequirements::SYS_071",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_072",
+   "target": "SatRequirements::SYS_072",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_073",
+   "target": "SatRequirements::SYS_073",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_080",
+   "target": "SatRequirements::SYS_080",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_081",
+   "target": "SatRequirements::SYS_081",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_082",
+   "target": "SatRequirements::SYS_082",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_090",
+   "target": "SatRequirements::SYS_090",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_091",
+   "target": "SatRequirements::SYS_091",
+   "key": "VERIFIES:"
+  },
+  {
+   "label": "VERIFIES",
+   "source": "Verification::VT_092",
+   "target": "SatRequirements::SYS_092",
+   "key": "VERIFIES:"
   }
  ]
 }

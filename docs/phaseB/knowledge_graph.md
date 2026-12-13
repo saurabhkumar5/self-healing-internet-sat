@@ -1,6 +1,6 @@
 # Knowledge Graph from the System Model
 
-**Document:** PB-04 Knowledge Graph · **Phase:** B · **Version:** 0.1 · **Date:** 13 December 2026
+**Document:** PB-04 Knowledge Graph · **Phase:** B · **Version:** 0.2 · **Date:** 14 December 2026
 **Code:** `kg/sysml_to_kg.py` · **Results:** `results/kg/`
 
 ## 1. Why a knowledge graph
@@ -13,7 +13,7 @@ The system model holds many relations: which part satisfies which requirement, w
 docs/phaseA/requirements.md
         |  kg/req_to_sysml.py
         v
-model/requirements.sysml  +  model/system.sysml      (SysML v2 textual notation)
+model/requirements.sysml + system.sysml + verification.sysml   (SysML v2 textual notation)
         |  kg/sysml_to_kg.py: parse -> resolve every reference -> build graph
         v
 knowledge graph (NetworkX)
@@ -35,7 +35,8 @@ This follows the same steps as a SysML-to-knowledge-graph mapping (model, model 
 | Function | 48 (9 top level, 39 level 2) | F5.2 Transfer undelivered messages |
 | State | 6 | handover |
 | FailureMode | 14 | FM-01 |
-| Definitions, packages, state machine | 51 | PowerPort, Microcontroller |
+| Verification | 51 | VT-031 |
+| Definitions, packages, state machine | 53 | PowerPort, Microcontroller, SystemRequirement |
 
 | Edge type | Meaning |
 |---|---|
@@ -47,6 +48,7 @@ This follows the same steps as a SysML-to-knowledge-graph mapping (model, model 
 | CONNECTED | port -> port |
 | OBSERVES | sensor -> part |
 | AFFECTS | failure mode -> part |
+| VERIFIES | verification -> requirement |
 | TRANSITION | mode -> mode, with trigger |
 | CONTAINS, TYPED_BY | structure of the model |
 
@@ -59,6 +61,7 @@ This follows the same steps as a SysML-to-knowledge-graph mapping (model, model 
 | Q3 | Which sensors observe the part where each failure happens, and how many different kinds of signal are there (is fusion possible)? |
 | Q4 | Can Sat B perform every service function after a handover? |
 | Q5 | Is every mode reachable, and can every mode reach safe mode? |
+| Q6 | Does every system requirement have a verification, and is the full chain mission requirement -> system requirement -> part -> verification complete? |
 
 ## 5. What the graph found (first run, before the SRR)
 
@@ -79,6 +82,7 @@ The first-run results are kept in `results/kg/query_results_run1.md`.
 | Q3 | Every doctor target (T1 to T4) is observed by at least three kinds of signal (thermal image, visible image, electrical, and for T1 to T3 also temperature), so fusion is possible for all of them. Non-target failures (latch-up, bit flips, CAN errors) have one or no observer, which is expected: they are handled by FDIR, not by prediction. |
 | Q4 | Sat B can perform all M1 service functions and the receiving side of the handover. |
 | Q5 | All modes reachable; all modes can reach safe mode; safe mode can return to nominal. |
+| Q6 | All 51 system requirements have a verification; all 51 chains complete; 3 passed (analyses), 48 open. |
 
 Full tables: `results/kg/query_results.md`.
 
@@ -89,6 +93,7 @@ Full tables: `results/kg/query_results.md`.
 ```
 pip install -r requirements.txt
 python kg/req_to_sysml.py      # requirements.md -> model/requirements.sysml
+python kg/verification.py      # verification matrix + model/verification.sysml
 python kg/sysml_to_kg.py       # model -> graph, queries, diagrams
 ```
 
@@ -104,5 +109,5 @@ RETURN DISTINCT f.name, f.doc
 | Limit | Next step |
 |---|---|
 | Fault propagation follows power paths only. | Add data and RF dependencies (for example antenna failure -> radio functions). |
-| The mapper covers the subset of SysML v2 used in this model. | Read the model through the SysML v2 API once it is checked with a SysML v2 tool (OI-B1). |
-| Verification activities are not in the graph yet. | Add them with the verification plan (Phase B, part 2), so the graph shows requirement -> part -> test. |
+| The mapper covers the subset of SysML v2 used in this model. | The model now passes the official SysML v2 pilot check; next, read it through the SysML v2 API. |
+| Verification status is set by hand in the generator. | Read test results from the test reports in Phases C and D. |

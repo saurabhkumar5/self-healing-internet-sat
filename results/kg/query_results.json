@@ -1052,5 +1052,24 @@
     "trigger": "CriticalFault"
    }
   ]
+ },
+ "Q6": {
+  "verifications": 51,
+  "sys_without_verification": [],
+  "by_status": {
+   "open": 48,
+   "passed (analysis done)": 3
+  },
+  "by_phase": {
+   "A": 2,
+   "B": 3,
+   "B, D": 2,
+   "C": 7,
+   "C, D": 7,
+   "D": 29,
+   "E": 1
+  },
+  "complete_chains": 51,
+  "system_requirements": 51
  }
 }

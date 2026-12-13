@@ -17,7 +17,7 @@
 - **Why:** small satellites often fail without warning. When a store-and-forward satellite dies, the messages on board are lost and its users lose service until the network reacts.
 - **New idea:** the satellite watches its own boards with a **visible camera + thermal camera + telemetry**, predicts onboard **which part will fail**, and **moves its users and data to another satellite before the failure**.
 - **How it is built:** step by step, like a real ESA/DLR mission: ECSS phases 0 to F, with a review at the end of each phase. Software and simulation come first; hardware comes after the design reviews.
-- **Status:** Phase 0 passed its review (MDR). Phase A passed its review (PRR). Phase B is under way: the architecture, the SysML v2 system model and the knowledge graph built from it are done, and the SRR has passed. Part 2 (interfaces, software, FDIR, verification plan, PDR) is next.
+- **Status:** Phase 0 passed its review (MDR). Phase A passed its review (PRR). Phase B is complete: architecture, SysML v2 model, knowledge graph (SRR passed), interfaces, software architecture, FDIR, verification plan and bill of materials. The Preliminary Design Review (PDR) is in review.
 
 ## The three core modules
 
@@ -55,8 +55,8 @@ Details: [prior art and novelty summary](docs/phase0/prior_art.md).
 |---|---|---|---|
 | 0 | Mission analysis and needs identification | MDR | ✅ Complete, MDR passed with open items |
 | A | Feasibility: requirements, budgets, FMEA | PRR | ✅ Complete, PRR passed with open items |
-| B | Preliminary definition: SysML model, knowledge graph, interfaces, verification plan | SRR, PDR | ⏳ Part 1 done (SRR passed with open items); part 2 next |
-| C | Detailed definition: flight software in the loop, all simulations | CDR | Not started |
+| B | Preliminary definition: SysML model, knowledge graph, interfaces, verification plan | SRR, PDR | ✅ Complete, SRR passed, PDR in review |
+| C | Detailed definition: flight software in the loop, all simulations | CDR | ⏳ Next |
 | D | Qualification and production: FlatSat, HIL, 3U engineering model | QR, AR, ORR | Not started |
 | E | Operations: ground demonstration of the full mission | FRR, LRR, CRR, ELR | Not started |
 | F | Disposal: end-of-life demo with handover | MCR | Not started |
@@ -85,16 +85,24 @@ Each review is tagged in Git (for example `v0-MDR`) so every baseline can be che
 | The SysML v2 model | [System model](docs/phaseB/system_model.md), [model/](model/) |
 | The knowledge graph and what it found | [Knowledge graph](docs/phaseB/knowledge_graph.md) |
 | The Phase B requirements review | [SRR](docs/reviews/SRR.md) |
+| Pins, buses, packets, storage | [ICD](docs/icd/icd.md) |
+| Flight software design | [Software architecture](docs/phaseB/software_architecture.md) |
+| How faults are handled | [FDIR](docs/phaseB/fdir.md) |
+| Ground station and message gateway | [Ground segment](docs/phaseB/ground_segment.md) |
+| End of life | [Disposal plan](docs/phaseB/disposal_plan.md) |
+| How every requirement is checked | [Verification plan](docs/verification/verification_plan.md), [matrix](docs/verification/verification_matrix.md) |
+| Parts and cost | [Bill of materials](docs/bom/bom.md) |
+| The Phase B design review | [PDR](docs/reviews/PDR.md) |
 
 ## Planned hardware (low cost, off the shelf)
 
 Raspberry Pi Pico 2 (main computer) · XIAO ESP32-S3 Sense (payload computer with camera) · MLX90640 thermal camera · SX1262 LoRa 868 MHz radios · INA3221 current/voltage sensors · DS18B20 temperature sensors · ICM-20948 IMU · GNSS module · FRAM + microSD storage · solar panels + LiPo battery · CAN bus · RTL-SDR for the ground station · open-source 3D-printed 3U frame (LibreCube LC2103).
 
-Estimated hardware cost: about €650 to €700. The final list is fixed at the Preliminary Design Review (Phase B).
+Hardware cost: 669.70 EUR in the baseline (536.70 EUR checked prices + 133 EUR estimates), 10.7 % below the 750 EUR limit. Full list: [bill of materials](docs/bom/bom.md).
 
 ## Planned software stack
 
-C/C++ flight software on the microcontrollers (framework chosen in Phase B) · Python simulations (orbit, network, handover) · 6G NTN simulation tools · TinyML for onboard inference (trained on Earth, uploaded over the radio link) · SysML for the system model · GitHub Actions for automated tests.
+F Prime (NASA JPL) on Zephyr RTOS for the Pico 2 boards, starting from the open PROVES Core Reference · ESP-IDF + TensorFlow Lite Micro on the payload · Python simulations (orbit, network, handover) · 6G NTN simulation tools · TinyML for onboard inference (trained on Earth, uploaded over the radio link) · SysML for the system model · GitHub Actions for automated tests.
 
 ## Results so far (Phase A, orbit design case)
 
@@ -112,7 +120,7 @@ C/C++ flight software on the microcontrollers (framework chosen in Phase B) · P
 
 ### System model and knowledge graph (Phase B)
 
-The SysML v2 model (`model/`) is turned into a knowledge graph of about 300 nodes and 770 relations. Queries on the graph check traceability, fault propagation, sensor coverage, handover readiness and mode safety. On its first run it found three real gaps (two requirements without a mission parent, a mission requirement without system requirements, and missing functions on Sat B), which were fixed before the SRR.
+The SysML v2 model (`model/`) passes the official SysML v2 pilot implementation check with 0 errors and 0 warnings, and is turned into a knowledge graph of about 360 nodes and 940 relations. Queries on the graph check traceability, fault propagation, sensor coverage, handover readiness, mode safety and verification coverage. On its first run it found three real gaps (two requirements without a mission parent, a mission requirement without system requirements, and missing functions on Sat B), which were fixed before the SRR.
 
 ![Sat A architecture generated from the model](results/kg/architecture_satA.png)
 
@@ -125,7 +133,9 @@ pip install -r requirements.txt
 python sim/orbit/contact_windows.py
 python sim/budgets/budgets.py
 python kg/req_to_sysml.py
+python kg/verification.py
 python kg/sysml_to_kg.py        # needs Graphviz (dot) for the diagrams
+python sim/budgets/bom_check.py
 ```
 
 ## The bigger vision
