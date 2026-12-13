@@ -17,7 +17,7 @@
 - **Why:** small satellites often fail without warning. When a store-and-forward satellite dies, the messages on board are lost and its users lose service until the network reacts.
 - **New idea:** the satellite watches its own boards with a **visible camera + thermal camera + telemetry**, predicts onboard **which part will fail**, and **moves its users and data to another satellite before the failure**.
 - **How it is built:** step by step, like a real ESA/DLR mission: ECSS phases 0 to F, with a review at the end of each phase. Software and simulation come first; hardware comes after the design reviews.
-- **Status:** Phase 0 passed its review (MDR). Phase A passed its review (PRR). Phase B is under way: the architecture, the SysML v2 system model and the knowledge graph built from it are done and in review (SRR).
+- **Status:** Phase 0 passed its review (MDR). Phase A passed its review (PRR). Phase B is under way: the architecture, the SysML v2 system model and the knowledge graph built from it are done, and the SRR has passed. Part 2 (interfaces, software, FDIR, verification plan, PDR) is next.
 
 ## The three core modules
 
@@ -55,7 +55,7 @@ Details: [prior art and novelty summary](docs/phase0/prior_art.md).
 |---|---|---|---|
 | 0 | Mission analysis and needs identification | MDR | ✅ Complete, MDR passed with open items |
 | A | Feasibility: requirements, budgets, FMEA | PRR | ✅ Complete, PRR passed with open items |
-| B | Preliminary definition: SysML model, knowledge graph, interfaces, verification plan | SRR, PDR | ⏳ Part 1 done (SRR in review); part 2 next |
+| B | Preliminary definition: SysML model, knowledge graph, interfaces, verification plan | SRR, PDR | ⏳ Part 1 done (SRR passed with open items); part 2 next |
 | C | Detailed definition: flight software in the loop, all simulations | CDR | Not started |
 | D | Qualification and production: FlatSat, HIL, 3U engineering model | QR, AR, ORR | Not started |
 | E | Operations: ground demonstration of the full mission | FRR, LRR, CRR, ELR | Not started |

@@ -1,6 +1,6 @@
 # SRR - System Requirements Review
 
-**Phase:** B (mid-phase) · **Date prepared:** 13 December 2026 · **Status:** Ready for review, decision pending
+**Phase:** B (mid-phase) · **Date prepared:** 13 December 2026 · **Status:** Passed with open items (13 December 2026)
 
 ## 1. Documents under review
 
@@ -52,6 +52,9 @@
 | Decision | Pass / Pass with open items / Rework |
 |---|---|
 | Reviewer | Saurabh Kumar |
-| Date | *(to be filled)* |
-| Result | *(to be filled; recommended: Pass with open items)* |
-| Baseline tag | v2-SRR *(after decision)* |
+| Date | 13 December 2026 |
+| Result | **Pass with open items** |
+| Reason | All system requirements are verifiable, traced to mission requirements and assigned to parts (checked by the knowledge graph). The open items need Phase B part 2 work and do not block it. |
+| Conditions | OI-05, OI-A2, OI-A4 and OI-B1 must be closed before the PDR; OI-A5 is closed in Phase C. |
+| Note | The reviewer is also the author; an independent read is still requested (OI-05, risk R-10). |
+| Baseline tag | v2-SRR |
