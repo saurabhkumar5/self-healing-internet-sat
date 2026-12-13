@@ -139,7 +139,7 @@ Uplink note: the uplink capacity is shared by all user nodes in view. User messa
 | Resource | Available | Needed (estimate) | Margin |
 |---|---|---|---|
 | Message store (microSD) | several GB | < 1 MB (all messages for 30 days) | very large |
-| Critical state (FRAM) | size fixed at PDR (at least 8 KB) | < 2 KB (mode, counters, handover state) | large |
+| Critical state (FRAM) | at least 8 KB (ICD 6.1) | about 5 KB (two copies of every record, ICD 6.1) | about 3 KB |
 | Main computer RAM (Pico 2, RP2350) | 520 KB | < 150 KB | > 70 % |
 | Payload computer RAM (ESP32-S3 + 8 MB PSRAM) | 512 KB + 8 MB | < 2 MB (images + model) | > 70 % |
 | Doctor model size (int8) | 8 MB flash | < 500 KB | > 90 % |
