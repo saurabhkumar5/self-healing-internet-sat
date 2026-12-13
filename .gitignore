@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Build output
+build/
+dist/
+*.o
+*.elf
+*.uf2
+*.bin
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large or generated data
+data/raw/
+*.h5
+*.ckpt
